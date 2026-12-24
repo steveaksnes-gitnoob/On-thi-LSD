@@ -39,7 +39,7 @@
       q.ghiChu && h("p", { class: "ghi" }, q.ghiChu),
       h("p", { class: "nhan-nho" }, LSD.nhan[q.nhanDapAn] + ". Câu hỏi lấy từ: " + q.goc.map(W.nguonChu).join("; ") + "."),
       W.moThem("Nguồn", () => W.nguon(q.nguon)),
-      h("p", {}, h("a", { href: c.link }, "Xem lại cảnh: " + c.canh.ten)));
+      h("p", {}, h("a", { href: c.link }, c.chuLink || "Xem lại cảnh: " + c.canh.ten)));
   }
 
   const soCau = bai => kho.filter(q => q.bai === bai).length;

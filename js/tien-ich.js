@@ -36,6 +36,8 @@
   W.bai = Object.fromEntries(LSD.baiHoc.map(b => [b.id, b]));
   W.canh = {};
   LSD.baiHoc.forEach(b => b.canh.forEach((c, i) => { W.canh[c.id] = { canh: c, bai: b, so: i + 1, link: "#/bai/" + b.id + "/" + (i + 1) }; }));
+  // Phần nhập môn không có cảnh: mở thẳng con số tương ứng
+  LSD.nhapMon.forEach(x => x.bo.forEach(b => { if (b.canh) Object.assign(W.canh[b.canh], { link: "#/nhap-mon/" + x.so, chuLink: "Xem lại phần nhập môn: " + b.ten }); }));
   W.changCua = bai => LSD.chang.find(ch => ch.bai.includes(+bai));
   W.baiCua = ch => ch.bai.map(b => W.bai[b]).filter(Boolean);
   W.linkChang = ch => ch.ngoai ? "#/nhap-mon" : "#/chang/" + ch.id;
