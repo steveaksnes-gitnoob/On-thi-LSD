@@ -49,7 +49,8 @@
     const g = LSD.nguon[n.t], p = [];
     p.push(n.t === "sach" ? "Sách 2025" : g.ten);
     if (n.lan) p.push("lần " + n.lan + (n.bo ? ", phần " + n.bo : ""));
-    if (n.cau) p.push("câu " + n.cau);
+    if (n.de) p.push("bài số " + n.de);
+    if (n.cau) p.push("câu " + n.cau + (n.cungY ? " (hỏi cùng ý)" : ""));
     if (n.m) p.push("mục " + (LSD.mucSach[n.m] || n.m));
     if (n.p) {
       const day = a => a.length > 2 && a.at(-1) - a[0] === a.length - 1 ? a[0] + " đến " + a.at(-1) : a.join(", ");

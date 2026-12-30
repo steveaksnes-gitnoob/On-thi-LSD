@@ -871,7 +871,7 @@ LSD.cauHoi = [
   nguon: [{ t: "sach", p: [87], m: "II.3.4", q: "trực tiếp là cao trào vận động giải phóng dân tộc 1939-1945" }, { t: "sach", p: [94], m: "C" }, { t: "sach", p: [47, 49], m: "II.1.3" }, { t: "sach", p: [79], m: "II.3.3" }]
 },
 {
-  id: "q67", bai: 8, canh: "b8c1", nhan: ["giaotrinh"], goc: [{ t: "sach", p: [95], cau: 19 }], nhanDapAn: "dapAnAI", giuThuTu: true,
+  id: "q67", bai: 8, canh: "b8c1", nhan: ["lop", "giaotrinh"], goc: [{ t: "sach", p: [95], cau: 19 }, { t: "utex", de: 1, cau: 15, cungY: true }], nhanDapAn: "dapAnAI", giuThuTu: true,
   cau: "Ngay sau khi Nhật đảo chính Pháp (09/3/1945), Đảng ta xác định kẻ thù cụ thể, trước mắt và duy nhất của nhân dân Đông Dương là đối tượng nào?",
   lc: ["Thực dân Pháp", "Phát xít Nhật", "Thực dân Pháp và phát xít Nhật", "Phong kiến phản động"],
   dung: 1,
@@ -1445,7 +1445,7 @@ LSD.cauHoi = [
   nguon: [{ t: "sach", p: [114], m: "2.I.2.1", q: "làm chỗ dựa chủ yếu, nguồn lực chủ yếu của cuộc chiến tranh" }, { t: "sach", p: [115], m: "2.I.2.1", q: "trên cơ sở đó tranh thủ sự ủng hộ, giúp đỡ của quốc tế khi có điều kiện" }]
 },
 {
-  id: "q111", bai: 10, canh: "b10c2", nhan: ["decuong"], goc: [{ t: "decuong", cau: 34 }], nhanDapAn: "dapAnAI",
+  id: "q111", bai: 10, canh: "b10c2", nhan: ["lop", "decuong"], goc: [{ t: "decuong", cau: 34 }, { t: "utex", de: 2, cau: 18, cungY: true }], nhanDapAn: "dapAnAI",
   cau: "Văn kiện nào của Trường Chinh trình bày tập trung đường lối kháng chiến chống Pháp năm 1947?",
   lc: ["Chính cương Đảng Lao động Việt Nam.", "Báo cáo chính trị tại Đại hội II.", "Chỉ thị Kháng chiến kiến quốc.", "Tác phẩm Kháng chiến nhất định thắng lợi."],
   dung: 3,
@@ -1641,7 +1641,7 @@ LSD.cauHoi = [
   nguon: [{ t: "sach", p: [118], m: "2.I.3.1", q: "Chính cương Đảng Lao động Việt Nam được Đại hội Đảng lần II thông qua" }, { t: "sach", p: [43], m: undefined }]
 },
 {
-  id: "q126", bai: 11, canh: "b11c2", nhan: ["giaotrinh"], goc: [{ t: "sach", p: [150, 151], cau: 26 }], nhanDapAn: "dapAnAI",
+  id: "q126", bai: 11, canh: "b11c2", nhan: ["lop", "giaotrinh"], goc: [{ t: "sach", p: [150, 151], cau: 26 }, { t: "utex", de: 2, cau: 16, cungY: true }], nhanDapAn: "dapAnAI",
   cau: "Chính cương Đảng Lao động Việt Nam (2/1951) đã nêu ra các tính chất của xã hội Việt Nam lúc này là gì?",
   lc: ["Dân chủ nhân dân, một phần thuộc địa và nửa phong kiến", "Dân chủ và dân tộc", "Thuộc địa nửa phong kiến", "Dân tộc và dân chủ mới"],
   dung: 0,
@@ -2477,7 +2477,7 @@ LSD.cauHoi = [
   nguon: [{ t: "sach", p: [14, 15], m: "0.I" }, { t: "slide2", p: [8] }]
 },
 {
-  id: "q190", bai: 1, canh: "b1c2", nhan: ["lop"], goc: [{ t: "lop", lan: "I", cau: 17 }], nhanDapAn: "dapAnAI",
+  id: "q190", bai: 1, canh: "b1c2", nhan: ["lop"], goc: [{ t: "lop", lan: "I", cau: 17 }, { t: "utex", de: 1, cau: 13, cungY: true }], nhanDapAn: "dapAnAI",
   cau: "Phân loại ba đường lối: (1) Độc lập dân tộc gắn với chủ nghĩa xã hội; (2) Đổi mới; (3) Đối ngoại. Cách xếp nào đúng?",
   lc: ["(1) Từng giai đoạn; (2) Chung, xuyên suốt; (3) Từng lĩnh vực.", "(1) Chung, xuyên suốt; (2) Từng giai đoạn; (3) Từng lĩnh vực.", "(1) Chung, xuyên suốt; (2) Từng lĩnh vực; (3) Từng giai đoạn.", "Từng lĩnh vực; (2) Từng giai đoạn; (3) Chung, xuyên suốt."],
   dung: 1,
@@ -2846,7 +2846,7 @@ LSD.cauHoi = [
   nguon: [{ t: "sach", p: [169], m: "3.I.2.2", q: "lấy giá - lương - tiền làm khâu đột phá để chuyển sang cơ chế hạch toán, kinh doanh xã hội chủ nghĩa" }]
 },
 {
-  id: "q218", bai: 15, canh: "b15c4", nhan: ["giaotrinh"], goc: [{ t: "sach", p: [204], cau: 13 }], nhanDapAn: "dapAnAI",
+  id: "q218", bai: 15, canh: "b15c4", nhan: ["lop", "giaotrinh"], goc: [{ t: "sach", p: [204], cau: 13 }, { t: "utex", de: 3, cau: 5, cungY: true }], nhanDapAn: "dapAnAI",
   cau: "Đại hội lần thứ IV của Đảng (12/1976) đã xác định đường lối công nghiệp hóa xã hội chủ nghĩa ở Việt Nam là:",
   lc: ["Ưu tiên phát triển công nghiệp nặng một cách hợp lý đồng thời phát triển nông nghiệp và công nghiệp nhẹ", "Ưu tiên phát triển công nghiệp nặng một cách hợp lý trên cơ sở phát triển nông nghiệp và công nghiệp nhẹ", "Tập trung sức phát triển nông nghiệp, ra sức phát triển hàng tiêu dùng và tiếp tục xây dựng một số ngành công nghiệp nặng quan trọng", "Tất cả các đáp án đều sai"],
   dung: 1,
@@ -2924,7 +2924,7 @@ LSD.cauHoi = [
   nguon: [{ t: "sach", p: [176], m: "3.II.1.2", q: "nhấn mạnh đại đoàn kết lấy mục tiêu chung làm điểm tương đồng, vì lợi ích chung của dân tộc" }]
 },
 {
-  id: "q224", bai: 16, canh: "b16c1", nhan: ["decuong"], goc: [{ t: "decuong", cau: 63 }], nhanDapAn: "dapAnAI",
+  id: "q224", bai: 16, canh: "b16c1", nhan: ["lop", "decuong"], goc: [{ t: "decuong", cau: 63 }, { t: "utex", de: 3, cau: 4, cungY: true }], nhanDapAn: "dapAnAI",
   cau: "Bài học đầu tiên được Đại hội VI (1986) rút ra là gì?",
   lc: ["Quán triệt tư tưởng “lấy dân làm gốc” trong toàn bộ hoạt động.", "Xuất phát từ thực tế, tôn trọng và hành động theo quy luật khách quan.", "Kết hợp sức mạnh dân tộc với sức mạnh thời đại trong mọi tình huống.", "Xây dựng Đảng ngang tầm yêu cầu lãnh đạo cách mạng trong giai đoạn mới."],
   dung: 0,
@@ -3540,7 +3540,7 @@ LSD.cauHoi = [
   nguon: [{ t: "sach", p: [199], m: "3.II.3.3", q: "có cả nguyên nhân khách quan và nguyên nhân chủ quan, trong đó nguyên nhân chủ quan là chủ yếu" }]
 },
 {
-  id: "q271", bai: 18, canh: "b18c1", nhan: ["giaotrinh"], goc: [{ t: "sach", p: [204], cau: 16 }], nhanDapAn: "dapAnAI",
+  id: "q271", bai: 18, canh: "b18c1", nhan: ["lop", "giaotrinh"], goc: [{ t: "sach", p: [204], cau: 16 }, { t: "utex", de: 3, cau: 16, cungY: true }], nhanDapAn: "dapAnAI",
   cau: "Trong Cương lĩnh năm 2011, Đảng ta đã xác định mấy đặc trưng cơ bản của chủ nghĩa xã hội ở Việt Nam?",
   lc: ["4 đặc trưng", "6 đặc trưng", "7 đặc trưng", "8 đặc trưng"],
   dung: 3,
@@ -3721,5 +3721,649 @@ LSD.cauHoi = [
     3: "Nước ta đã đạt điều này từ năm 2008."
   },
   nguon: [{ t: "gt2026", p: [13], q: "hiện thực hóa tầm nhìn đến năm 2045 trở thành nước phát triển, thu nhập cao" }, { t: "sach", p: [193, 194], m: "3.II.2.6" }, { t: "sach", p: [197], m: "3.II.3.1" }]
+},
+{
+  id: "q285", bai: 5, canh: "b5c2", nhan: ["lop"], goc: [{ t: "utex", de: 1, cau: 1 }], nhanDapAn: "dapAnLop",
+  cau: "Trong cao trào 1930–1931, tổ chức nào trực tiếp thể hiện hoạt động tự quản của quần chúng ở những địa bàn đấu tranh mạnh tại Nghệ An, Hà Tĩnh?",
+  lc: ["Các hội đồng dân biểu do chính quyền thuộc địa bầu.", "Các Xô viết ra đời tại một số làng, xã.", "Các ủy ban của Mặt trận Dân chủ Đông Dương.", "Các cơ quan hành chính của Chính phủ cách mạng lâm thời."],
+  dung: 1,
+  viSao: "Chính quyền địch ở nhiều xã tan rã, nông hội đứng ra quản lý đời sống trong thôn, xã theo kiểu Xô viết.",
+  sai: {
+    0: "Cơ quan của chính quyền thuộc địa thì không thể là tổ chức tự quản của quần chúng.",
+    2: "Nhầm mốc. Mặt trận Dân chủ Đông Dương thuộc giai đoạn 1936 - 1939.",
+    3: "Nhầm mốc. Chính phủ lâm thời ra đời trong Cách mạng Tháng Tám năm 1945."
+  },
+  nguon: [{ t: "sach", p: [42], m: "II.1.1", q: "dưới hình thức các ủy ban tự quản theo kiểu Xô viết" }, { t: "sach", p: [53, 54], m: "II.2.1" }, { t: "sach", p: [84], m: "II.3.4" }]
+},
+{
+  id: "q286", bai: 7, canh: "b7c5", nhan: ["lop"], goc: [{ t: "utex", de: 1, cau: 2 }], nhanDapAn: "dapAnLop",
+  cau: "Một sơ đồ ghi “Hội nghị tháng 11/1939 hoàn tất chuyển hướng giải phóng dân tộc; Hội nghị tháng 5/1941 chỉ lặp lại chủ trương cũ”. Đánh giá chính xác hơn là gì?",
+  lc: ["Hội nghị 11/1939 đặt nhiệm vụ đấu tranh dân chủ lên trước; Hội nghị 5/1941 lần đầu xác định chống phát xít ở châu Âu.", "Hội nghị 11/1939 mở đầu chuyển hướng; Hội nghị 5/1941 hoàn chỉnh việc đặt giải phóng dân tộc lên hàng đầu và xác định tổ chức, chuẩn bị khởi nghĩa.", "Hội nghị 11/1939 tập trung chủ yếu vào giành chính quyền đô thị; Hội nghị 5/1941 tập trung cải cách ruộng đất triệt để.", "Hội nghị 11/1939 và 5/1941 đều ưu tiên mặt trận đấu tranh công khai, hợp pháp như giai đoạn 1936–1939."],
+  dung: 1,
+  viSao: "Tháng 11/1939 mở đầu, tháng 5/1941 hoàn chỉnh. Hội nghị 5/1941 còn coi chuẩn bị khởi nghĩa vũ trang là nhiệm vụ trung tâm.",
+  sai: {
+    0: "Đấu tranh dân chủ là trọng tâm của 1936 - 1939. Từ 11/1939 Đảng đã chuyển sang giải phóng dân tộc.",
+    2: "Hội nghị 5/1941 vẫn tạm gác khẩu hiệu chia ruộng đất của địa chủ, không hề làm cải cách ruộng đất triệt để.",
+    3: "Từ 11/1939 Đảng đã chuyển sang hoạt động bí mật, bất hợp pháp."
+  },
+  nguon: [{ t: "sach", p: [68], m: "II.3.1", q: "đã hoàn chỉnh chủ trương thay đổi chiến lược cách mạng được đề ra từ Hội nghị tháng 11/1939" }, { t: "sach", p: [63, 66, 67], m: "II.3.1" }, { t: "sach", p: [52], m: "II.2.1" }]
+},
+{
+  id: "q287", bai: 3, canh: "b3c4", nhan: ["lop"], goc: [{ t: "utex", de: 1, cau: 3 }], nhanDapAn: "dapAnLop",
+  cau: "Trong các phương thức chuẩn bị về tổ chức của Nguyễn Ái Quốc, báo Thanh niên gắn trực tiếp với nhiệm vụ nào của Hội Việt Nam Cách mạng Thanh niên?",
+  lc: ["Tổ chức đợt vận động thành lập Mặt trận Dân chủ Đông Dương năm 1938.", "Tuyên truyền, truyền bá tư tưởng cách mạng vô sản và định hướng hoạt động của cán bộ, hội viên.", "Công bố Luận cương tháng 10/1930 và giải thích nhiệm vụ phản phong cho đảng viên.", "Đăng tải Báo cáo chính trị Đại hội I và phổ biến Điều lệ Đảng đã thông qua."],
+  dung: 1,
+  viSao: "Thanh niên là tờ báo của Hội, nên việc chính là tuyên truyền và định hướng cho cán bộ, hội viên.",
+  sai: {
+    0: "Nhầm mốc. Báo ra đời năm 1925, còn Mặt trận Dân chủ là chuyện của năm 1938.",
+    2: "Luận cương 10/1930 là văn kiện của Đảng, có sau khi Đảng thành lập.",
+    3: "Đại hội I của Đảng họp năm 1935, sau khi Đảng đã thành lập."
+  },
+  ghiChu: "Sách chỉ ghi báo là cơ quan ngôn luận của Hội, nhiệm vụ tuyên truyền được suy ra từ đó.",
+  nguon: [{ t: "sach", p: [36], m: "I.2", q: "sáng lập tờ báo Thanh niên làm cơ quan ngôn luận của Hội" }, { t: "sach", p: [53, 54], m: "II.2.1" }, { t: "sach", p: [44], m: "II.1.2" }, { t: "sach", p: [49], m: "II.1.3" }]
+},
+{
+  id: "q288", bai: 1, canh: "b1c4", nhan: ["lop"], goc: [{ t: "utex", de: 1, cau: 4 }], nhanDapAn: "dapAnLop",
+  cau: "Trong các nhiệm vụ của khoa học Lịch sử Đảng, nội dung nào tập trung rút ra kinh nghiệm, bài học và quy luật từ các chặng đường hoạt động?",
+  lc: ["Tái hiện trung thực diễn biến, sự kiện và những dấu mốc lãnh đạo của Đảng.", "Tổng kết lịch sử Đảng để khái quát kinh nghiệm, bài học và các vấn đề lý luận.", "Làm rõ năng lực và sức chiến đấu của hệ thống tổ chức đảng từ Trung ương đến cơ sở.", "Trình bày có hệ thống các Cương lĩnh, đường lối qua những thời kỳ lịch sử."],
+  dung: 1,
+  viSao: "Rút ra kinh nghiệm, bài học, quy luật là việc của nhiệm vụ tổng kết lịch sử Đảng.",
+  sai: {
+    0: "Đây là nhiệm vụ tái hiện tiến trình lịch sử.",
+    2: "Đây là nhiệm vụ làm rõ vai trò, sức chiến đấu của hệ thống tổ chức đảng.",
+    3: "Đây là nhiệm vụ trình bày có hệ thống Cương lĩnh, đường lối."
+  },
+  nguon: [{ t: "sach", p: [18], m: "0.II", q: "làm rõ kinh nghiệm, bài học, quy luật và những vấn đề lý luận của cách mạng Việt Nam" }]
+},
+{
+  id: "q289", bai: 8, canh: "b8c3", nhan: ["lop"], goc: [{ t: "utex", de: 1, cau: 5 }], nhanDapAn: "dapAnLop",
+  cau: "Một nhóm mô phỏng quyết định tháng 8/1945 đề xuất đợi lực lượng Đồng minh vào Đông Dương rồi mới phát động tổng khởi nghĩa. Điểm bất hợp lý cốt lõi của phương án này là gì?",
+  lc: ["Có nguy cơ chậm hoàn thành chương trình cải cách ruộng đất vốn là nhiệm vụ trực tiếp trong tháng 8/1945.", "Có nguy cơ làm lực lượng Việt Minh mạnh lên quá sớm, gây khó khăn cho việc đàm phán thống nhất mặt trận.", "Có nguy cơ để quân Pháp đã giải giáp Nhật trước đó thay thế tổ chức Mặt trận Việt Minh.", "Có nguy cơ bỏ lỡ thời cơ sau khi Nhật đầu hàng nhưng trước khi quân Đồng minh vào giải giáp, làm thay đổi tương quan chính trị."],
+  dung: 3,
+  viSao: "Thời cơ nằm giữa hai mốc: sau khi Nhật đầu hàng và trước khi quân Đồng minh vào. Đợi là mất.",
+  sai: {
+    0: "Tháng 8/1945 việc trước mắt là giành chính quyền, không phải cải cách ruộng đất.",
+    1: "Việt Minh mạnh lên là thuận lợi, không phải điều phải tránh.",
+    2: "Ngược sự thật. Nhật đã đảo chính Pháp từ tháng 3/1945, không có chuyện Pháp giải giáp Nhật."
+  },
+  nguon: [{ t: "sach", p: [79], m: "II.3.4", q: "vấn đề giành chính quyền được đặt ra như một cuộc chạy đua nước rút với quân Đồng minh" }, { t: "sach", p: [75, 76], m: "II.3.3" }]
+},
+{
+  id: "q290", bai: 7, canh: "b7c6", nhan: ["lop"], goc: [{ t: "utex", de: 1, cau: 6 }], nhanDapAn: "dapAnLop",
+  cau: "Khi thành lập Việt Minh năm 1941, tiêu chuẩn tập hợp lực lượng cứu nước được nhấn mạnh theo hướng nào?",
+  lc: ["Lòng yêu nước và sự tán thành mục tiêu cứu quốc, vượt khác biệt về giai cấp và tín ngưỡng.", "Sự tham gia vào một chính đảng thống nhất trước khi vào các hội cứu quốc.", "Sự thống nhất về thành phần giai cấp, trước hết là công nhân và nông dân.", "Sự chấp nhận đầy đủ học thuyết Mác – Lênin của từng hội viên."],
+  dung: 0,
+  viSao: "Việt Minh mở cửa cho mọi người yêu nước. Điều cốt yếu là tinh thần cứu quốc.",
+  sai: {
+    1: "Việt Minh là mặt trận của nhiều tầng lớp, không bắt vào một đảng trước.",
+    2: "Dễ nhầm với lực lượng nòng cốt. Tiêu chuẩn vào Việt Minh rộng hơn công nhân, nông dân.",
+    3: "Hội nghị nói rõ: hội viên không nhất thiết phải hiểu chủ nghĩa cộng sản."
+  },
+  nguon: [{ t: "sach", p: [67], m: "II.3.1", q: "điều cốt yếu hơn hết là họ có tinh thần cứu quốc và muốn tranh đấu cứu quốc" }, { t: "sach", p: [71], m: "II.3.2" }]
+},
+{
+  id: "q291", bai: 1, canh: "b1c3", nhan: ["lop"], goc: [{ t: "utex", de: 1, cau: 7 }], nhanDapAn: "dapAnLop",
+  cau: "Trong công tác xây dựng Đảng, phương án nào phản ánh đúng trọng tâm của xây dựng Đảng về tư tưởng?",
+  lc: ["Kiện toàn bộ máy tổ chức, xây dựng đội ngũ cán bộ và thực hiện các nguyên tắc tổ chức.", "Xây dựng cương lĩnh, xác định đường lối và tổ chức thực hiện các chủ trương chính trị.", "Giáo dục các chuẩn mực đạo đức cách mạng, rèn luyện tác phong và phòng ngừa suy thoái lối sống.", "Truyền bá, vận dụng, phát triển và bảo vệ nền tảng tư tưởng; tạo sự thống nhất về nhận thức."],
+  dung: 3,
+  viSao: "Gắn với tư tưởng là các chữ: truyền bá, vận dụng, phát triển, bảo vệ nền tảng tư tưởng và thống nhất nhận thức.",
+  sai: {
+    0: "Bộ máy, cán bộ, nguyên tắc tổ chức là xây dựng Đảng về tổ chức.",
+    1: "Cương lĩnh, đường lối là xây dựng Đảng về chính trị.",
+    2: "Chuẩn mực đạo đức, lối sống là xây dựng Đảng về đạo đức."
+  },
+  nguon: [{ t: "sach", p: [15], m: "0.I", q: "xây dựng Đảng về tư tưởng là xác định, truyền bá, vận dụng, bổ sung, phát triển, bảo vệ nền tảng tư tưởng của Đảng" }, { t: "sach", p: [16], m: "0.I" }]
+},
+{
+  id: "q292", bai: 7, canh: "b7c5", nhan: ["lop"], goc: [{ t: "utex", de: 1, cau: 8 }], nhanDapAn: "dapAnLop",
+  cau: "Một bản tóm tắt Hội nghị Trung ương 8 (1941) ghi: “Tạm gác cách mạng ruộng đất tức là chưa đặt ra bất cứ quyền lợi kinh tế nào của nông dân”. Phương án sửa nào phù hợp?",
+  lc: ["Ưu tiên độc lập dân tộc, đồng thời tiến hành cải cách ruộng đất triệt để ở mọi vùng để tạo động lực chính cho khởi nghĩa.", "Ưu tiên độc lập dân tộc, tạm gác chia ruộng đất nói chung nhưng vẫn giảm tô, giảm tức và tịch thu ruộng đất đế quốc, Việt gian chia cho dân nghèo.", "Chủ trương phân phối lại ruộng công sau cách mạng thành công, chưa giải quyết tô, tức trong giai đoạn chuẩn bị.", "Giữ nguyên đấu tranh đòi quyền dân chủ 1936–1939, chỉ bổ sung chính sách giảm tô, giảm tức ở nông thôn."],
+  dung: 1,
+  viSao: "Tạm gác không có nghĩa là bỏ quyền lợi của nông dân: vẫn giảm tô, giảm tức, vẫn lấy ruộng của đế quốc, Việt gian chia cho dân cày nghèo.",
+  sai: {
+    0: "Nửa đầu đúng, nửa sau sai. Khẩu hiệu đánh đổ địa chủ, chia ruộng đất vẫn đang tạm gác.",
+    2: "Sai ở vế bỏ qua tô, tức. Giảm tô, giảm tức được nêu ngay trong giai đoạn này.",
+    3: "Năm 1941 trọng tâm đã là giải phóng dân tộc, không còn là đòi dân chủ như 1936 - 1939."
+  },
+  nguon: [{ t: "sach", p: [66], m: "II.3.1", q: "chia lại ruộng đất công cho công bằng, giảm tô, giảm tức" }, { t: "sach", p: [51, 52], m: "II.2.1" }]
+},
+{
+  id: "q293", bai: 4, canh: "b4c1", nhan: ["lop"], goc: [{ t: "utex", de: 1, cau: 9 }], nhanDapAn: "dapAnLop",
+  cau: "Ba tổ chức cộng sản thành lập năm 1929 phản ánh bước tiến phong trào cách mạng nhưng cũng làm nảy sinh trở ngại trực tiếp nào đối với sự lãnh đạo?",
+  lc: ["Các nhóm có tổ chức riêng nhưng đã thống nhất ban lãnh đạo chung trước khi thành lập Đảng.", "Phân tán lực lượng và tổ chức lãnh đạo, làm suy yếu sự thống nhất hành động giữa các nhóm cộng sản.", "Các nhóm đều hoạt động bí mật và chưa có chủ trương liên hệ với phong trào công nhân, nông dân.", "Các nhóm cùng định hướng vô sản nhưng chỉ hoạt động tại một vùng lãnh thổ nên không thể lan rộng."],
+  dung: 1,
+  viSao: "Ba tổ chức cùng chí hướng nhưng hoạt động riêng, nên lực lượng bị phân tán và tổ chức thiếu thống nhất.",
+  sai: {
+    0: "Ngược sự thật. Chưa có ban lãnh đạo chung, vì thế mới cần Hội nghị hợp nhất.",
+    2: "Trở ngại được nêu là sự chia rẽ, không phải việc hoạt động bí mật.",
+    3: "Không chỉ một vùng: An Nam Cộng sản Đảng ở Nam Kỳ, Đông Dương Cộng sản Liên đoàn ở Trung Kỳ."
+  },
+  nguon: [{ t: "sach", p: [37], m: "I.3.1", q: "gây phân tán về lực lượng và thiếu thống nhất về tổ chức trên cả nước" }]
+},
+{
+  id: "q294", bai: 8, canh: "b8c2", nhan: ["lop"], goc: [{ t: "utex", de: 1, cau: 10 }], nhanDapAn: "dapAnLop",
+  cau: "Vì sao cao trào kháng Nhật cứu nước (1945) tạo tiền đề trực tiếp cho Tổng khởi nghĩa?",
+  lc: ["Vì kết thúc đồng thời chiến tranh thế giới và chế độ thuộc địa ở Đông Dương ngay từ tháng 3/1945.", "Vì hoàn thành xây dựng chính phủ trung ương trước khi quân Nhật tuyên bố đầu hàng.", "Vì chuyển đấu tranh chính trị sang đàm phán hòa bình với Nhật về việc trao chính quyền.", "Vì thúc đẩy lực lượng chính trị và vũ trang, mở rộng địa bàn, tích lũy thực tiễn khởi nghĩa từng phần."],
+  dung: 3,
+  viSao: "Cao trào chính là khởi nghĩa từng phần: lực lượng lớn lên, địa bàn rộng ra, nhiều nơi giành được chính quyền trước.",
+  sai: {
+    0: "Nhầm mốc. Nhật đầu hàng Đồng minh ngày 15/8/1945, không phải tháng 3/1945.",
+    1: "Chính phủ lâm thời ra mắt sau khi Nhật đầu hàng.",
+    2: "Đảng chủ trương khởi nghĩa, không đàm phán với Nhật để xin trao chính quyền."
+  },
+  nguon: [{ t: "sach", p: [79], m: "II.3.3", q: "Cao trào kháng Nhật cứu nước là một cuộc khởi nghĩa từng phần và chiến tranh du kích cục bộ, giành chính quyền ở những nơi có điều kiện." }, { t: "sach", p: [76, 77], m: "II.3.3" }, { t: "sach", p: [84], m: "II.3.4" }]
+},
+{
+  id: "q295", bai: 1, canh: "b1c4", nhan: ["lop"], goc: [{ t: "utex", de: 1, cau: 11 }], nhanDapAn: "dapAnLop",
+  cau: "Vì sao nhiệm vụ tổng kết lịch sử Đảng không thể đồng nhất với việc tái hiện trình tự các sự kiện lịch sử?",
+  lc: ["Vì tái hiện làm rõ diễn biến và bối cảnh từ tư liệu, còn tổng kết khái quát kinh nghiệm, bài học trên cơ sở tiến trình đó.", "Vì tái hiện tập trung xác định quy luật, còn tổng kết chủ yếu mô tả những biến cố theo niên đại.", "Vì tổng kết có thể thay việc kiểm chứng tư liệu gốc bằng những nhận định về kết quả phát triển.", "Vì tổng kết chỉ phân tích các văn kiện đã ban hành, còn tái hiện chỉ nghiên cứu hoạt động quần chúng."],
+  dung: 0,
+  viSao: "Tái hiện cho biết chuyện đã diễn ra thế nào. Tổng kết đi tiếp một bước: rút ra kinh nghiệm, bài học.",
+  sai: {
+    1: "Đảo ngược hai nhiệm vụ.",
+    2: "Tổng kết phải dựa trên tư liệu và tiến trình đã được làm rõ, không thay thế được chúng.",
+    3: "Cắt đôi một cách máy móc. Cả hai nhiệm vụ đều xét trọn quá trình lãnh đạo, đấu tranh."
+  },
+  nguon: [{ t: "sach", p: [18], m: "0.II", q: "tổng kết từng chặng đường và suốt tiến trình lịch sử, làm rõ kinh nghiệm, bài học, quy luật" }]
+},
+{
+  id: "q296", bai: 6, canh: "b6c2", nhan: ["lop"], goc: [{ t: "utex", de: 1, cau: 12 }], nhanDapAn: "dapAnLop",
+  cau: "Vì sao trong năm 1936 Đảng chuyển trọng tâm sang các yêu sách dân sinh, dân chủ mà không xem đó là từ bỏ nhiệm vụ chiến lược?",
+  lc: ["Vì tương quan lực lượng cho phép chuyển trực tiếp sang giành chính quyền, nên các yêu sách dân sinh được sử dụng như biện pháp hỗ trợ.", "Vì những điều kiện chính trị thuận lợi đã làm cho mục tiêu chống phản động thuộc địa không cần giữ vị trí trong chương trình hành động trước mắt.", "Vì yêu sách trước mắt tương ứng tương quan lực lượng và điều kiện chính trị, tạo cơ sở tập hợp quần chúng cho mục tiêu lâu dài.", "Vì Đảng xem nhiệm vụ dân chủ là nhiệm vụ chiến lược thay cho phản đế và điền địa trong giai đoạn mới."],
+  dung: 2,
+  viSao: "Mục tiêu lâu dài giữ nguyên. Đòi dân sinh, dân chủ là việc vừa sức lúc đó, để tập hợp quần chúng cho bước sau.",
+  sai: {
+    0: "Ngược lại. Đảng thấy phong trào chưa tới trình độ trực tiếp đánh đổ đế quốc Pháp.",
+    1: "Phản động thuộc địa và tay sai chính là kẻ thù trước mắt, không hề bị bỏ ra.",
+    3: "Nhiệm vụ chiến lược vẫn là phản đế và điền địa. Dân chủ là yêu cầu trước mắt."
+  },
+  nguon: [{ t: "sach", p: [51], m: "II.2.1", q: "Đảng xác định cần phải nắm lấy những yêu cầu đó để phát động quần chúng đấu tranh tạo tiền đề đưa cách mạng tiến lên bước cao hơn sau này." }]
+},
+{
+  id: "q297", bai: 7, canh: "b7c2", nhan: ["lop"], goc: [{ t: "utex", de: 1, cau: 14 }], nhanDapAn: "dapAnLop",
+  cau: "Hội nghị Trung ương tháng 11/1939 quyết định lập mặt trận nào nhằm tập hợp lực lượng phản đế, giải phóng các dân tộc Đông Dương?",
+  lc: ["Mặt trận Dân chủ Đông Dương, vận động tự do, dân chủ và cải thiện đời sống trong giai đoạn 1936–1939.", "Mặt trận thống nhất dân tộc phản đế Đông Dương, huy động các lực lượng có mục tiêu giải phóng dân tộc.", "Mặt trận Việt Nam độc lập đồng minh, tổ chức các hội cứu quốc từ năm 1941.", "Mặt trận Liên hiệp quốc dân Việt Nam, mở rộng đoàn kết trong cuộc kháng chiến chống Pháp sau năm 1951."],
+  dung: 1,
+  viSao: "Mục tiêu đổi sang giải phóng dân tộc, nên mặt trận mới mang hai chữ dân tộc phản đế.",
+  sai: {
+    0: "Đây là mặt trận của giai đoạn trước, đã không còn hợp với tình hình mới.",
+    2: "Đây là Việt Minh, lập theo quyết định của Hội nghị 5/1941.",
+    3: "Đây là mặt trận thời kháng chiến chống Pháp, xuất hiện sau hơn mười năm."
+  },
+  nguon: [{ t: "sach", p: [63], m: "II.3.1", q: "Ngày nay phải thành lập Mặt trận thống nhất dân tộc phản đế Đông Dương" }, { t: "sach", p: [67], m: "II.3.1" }, { t: "sach", p: [53, 54], m: "II.2.1" }]
+},
+{
+  id: "q298", bai: 4, canh: "b4c3", nhan: ["lop"], goc: [{ t: "utex", de: 1, cau: 16 }], nhanDapAn: "dapAnLop",
+  cau: "Trong Chánh cương vắn tắt (1930), chủ trương đối với các sản nghiệp lớn của tư bản đế quốc Pháp được xác định thế nào?",
+  lc: ["Tịch thu để chia quyền sở hữu trực tiếp cho công nhân.", "Trưng mua để giao các công hội tự quản theo ngành.", "Quốc hữu hóa sau khi hoàn thành cải cách ruộng đất.", "Tịch thu để giao cho Chính phủ công nông binh quản lý."],
+  dung: 3,
+  viSao: "Chú ý hai chữ: thâu hết (tịch thu) và giao cho Chính phủ công nông binh quản lý.",
+  sai: {
+    0: "Sản nghiệp giao cho Chính phủ quản lý, không chia cho từng công nhân.",
+    1: "Cương lĩnh ghi thâu hết, không phải mua lại.",
+    2: "Văn kiện không đặt điều kiện phải xong cải cách ruộng đất trước."
+  },
+  nguon: [{ t: "sach", p: [38], m: "I.3.3", q: "của tư bản đế quốc chủ nghĩa Pháp để giao cho Chính phủ công nông binh quản lý" }]
+},
+{
+  id: "q299", bai: 1, canh: "b1c1", nhan: ["lop"], goc: [{ t: "utex", de: 1, cau: 17 }], nhanDapAn: "dapAnLop",
+  cau: "Một nhóm sinh viên nghiên cứu một giai đoạn lãnh đạo của Đảng nhưng chỉ trích dẫn các chủ trương đã ban hành, không đối chiếu việc thực hiện và bỏ qua các hạn chế được ghi nhận. Cách điều chỉnh nào đúng với yêu cầu nghiên cứu Lịch sử Đảng?",
+  lc: ["Chỉ bổ sung thêm những thành tựu nổi bật để chứng minh giá trị của đường lối, không cần đánh giá khó khăn.", "Thay toàn bộ văn kiện bằng số liệu kết quả thực hiện, vì tư liệu thực tiễn có thể thay việc xác định chủ trương.", "Kết hợp nghiên cứu đường lối với chỉ đạo thực tiễn, đánh giá cả thành tựu và hạn chế trên cơ sở tư liệu được kiểm chứng.", "Giữ nguyên cách làm, vì nội dung đường lối đã phản ánh đầy đủ cả quá trình lãnh đạo và tổ chức thực hiện."],
+  dung: 2,
+  viSao: "Phải xem cả chủ trương lẫn việc thực hiện, cả thành tựu lẫn hạn chế, và dựa vào tư liệu đã kiểm chứng.",
+  sai: {
+    0: "Vẫn né hạn chế, nên chưa khách quan.",
+    1: "Nghiêng sang phía ngược lại. Bỏ văn kiện thì không biết chủ trương là gì.",
+    3: "Đường lối trên giấy không cho biết việc thực hiện ra sao."
+  },
+  nguon: [{ t: "sach", p: [15], m: "0.I", q: "Đảng ta cũng chỉ rõ những hạn chế, khuyết điểm, khó khăn và thách thức trong quá trình lãnh đạo đất nước" }, { t: "sach", p: [14], m: "0.I" }, { t: "sach", p: [19], m: "0.III" }]
+},
+{
+  id: "q300", bai: 6, canh: "b6c2", nhan: ["lop"], goc: [{ t: "utex", de: 1, cau: 18 }], nhanDapAn: "dapAnLop",
+  cau: "Đối tượng đấu tranh trực tiếp được Đảng nêu ra trong chủ trương tháng 7/1936 là lực lượng nào?",
+  lc: ["Bọn phản động thuộc địa và tay sai, gắn với yêu sách chống phát xít, đòi dân chủ, cơm áo, hòa bình.", "Toàn bộ giai cấp tư sản bản xứ, gắn với yêu sách tịch thu tất cả nhà máy, xí nghiệp.", "Các đoàn thể chính trị công khai, gắn với việc phục hồi tổ chức bí mật của Đảng.", "Các lực lượng giải giáp quân Nhật, gắn với nhiệm vụ giành chính quyền ngay."],
+  dung: 0,
+  viSao: "Kẻ thù trước mắt là phản động thuộc địa và tay sai, chưa phải toàn bộ đế quốc Pháp.",
+  sai: {
+    1: "Ngược chủ trương. Đảng muốn liên hiệp cả tư sản bản xứ, không đánh vào toàn bộ giai cấp này.",
+    2: "Các đoàn thể công khai là nơi tập hợp quần chúng, không phải đối tượng đấu tranh.",
+    3: "Nhầm mốc. Giải giáp quân Nhật là chuyện của năm 1945."
+  },
+  nguon: [{ t: "sach", p: [51], m: "II.2.1", q: "kẻ thù trước mắt nguy hại nhất của nhân dân Đông Dương là bọn phản động thuộc địa và bè lũ tay sai của chúng" }, { t: "sach", p: [54], m: "II.2.1" }, { t: "sach", p: [79], m: "II.3.4" }]
+},
+{
+  id: "q301", bai: 5, canh: "b5c5", nhan: ["lop"], goc: [{ t: "utex", de: 1, cau: 19 }], nhanDapAn: "dapAnLop",
+  cau: "Về tập hợp lực lượng, nội dung nào chỉ ra đúng hạn chế nổi bật của Luận cương tháng 10/1930 so với Cương lĩnh đầu tiên?",
+  lc: ["Chưa xác định giai cấp công nhân có thể lãnh đạo cách mạng và cần liên minh với nông dân.", "Chưa đánh giá đầy đủ khả năng cách mạng và vai trò liên minh của một số tầng lớp ngoài công nhân, nông dân.", "Chưa khẳng định cách mạng Việt Nam có quan hệ với cách mạng thế giới.", "Chưa thừa nhận có mâu thuẫn giữa nhân dân thuộc địa với chủ nghĩa đế quốc."],
+  dung: 1,
+  viSao: "Luận cương chưa thấy hết khả năng cách mạng của tiểu tư sản, tư sản dân tộc và bộ phận địa chủ yêu nước.",
+  sai: {
+    0: "Ngược lại. Luận cương nhấn mạnh công nhân và nông dân.",
+    2: "Luận cương xác định cách mạng Việt Nam là một bộ phận của cách mạng vô sản thế giới.",
+    3: "Luận cương có nêu phản đế. Hạn chế là không coi mâu thuẫn dân tộc là chủ yếu."
+  },
+  nguon: [{ t: "sach", p: [46], m: "II.1.2", q: "đánh giá không đúng vai trò cách mạng của tầng lớp tiểu tư sản, phủ nhận mặt tích cực của tư sản dân tộc" }, { t: "sach", p: [44, 45], m: "II.1.2" }]
+},
+{
+  id: "q302", bai: 1, canh: "b1c5", nhan: ["lop"], goc: [{ t: "utex", de: 1, cau: 20 }], nhanDapAn: "dapAnLop",
+  cau: "Khi phân tích một bước chuyển trong đường lối của Đảng, phương án nào thể hiện đúng sự bổ trợ giữa phương pháp lịch sử và phương pháp lôgic?",
+  lc: ["Phương pháp lịch sử nêu quy luật trước; phương pháp lôgic phục dựng tuần tự mọi sự kiện sau.", "Phương pháp lịch sử tập trung xác minh kết luận lý luận; phương pháp lôgic kiểm tra niên đại và nhân vật.", "Phương pháp lịch sử tái hiện bối cảnh, diễn tiến cụ thể; phương pháp lôgic khái quát bản chất và quan hệ có tính quy luật.", "Phương pháp lịch sử và phương pháp lôgic xử lý hai loại hiện tượng độc lập, nên chỉ cần chọn một trong hai."],
+  dung: 2,
+  viSao: "Lịch sử tái hiện chuyện đã diễn ra. Lôgic khái quát để thấy bản chất, quy luật. Hai cách bổ trợ cho nhau.",
+  sai: {
+    0: "Đảo ngược vai trò của hai phương pháp.",
+    1: "Cũng đảo ngược: xác minh niên đại, diễn biến thuộc về phương pháp lịch sử.",
+    3: "Hai phương pháp phải kết hợp, không chọn một bỏ một."
+  },
+  nguon: [{ t: "sach", p: [21], m: "0.III", q: "phương pháp logic đi sâu tìm hiểu cái bản chất, cái phổ biến, cái lặp lại của các hiện tượng, các sự kiện" }, { t: "sach", p: [20], m: "0.III" }]
+},
+{
+  id: "q303", bai: 12, canh: "b12c5", nhan: ["lop"], goc: [{ t: "utex", de: 2, cau: 1 }], nhanDapAn: "dapAnLop",
+  cau: "Phong trào Đồng khởi (1959–1960) đánh dấu sự chuyển biến cơ bản nào về thế chiến lược của cách mạng miền Nam?",
+  lc: ["Từ thế giữ gìn lực lượng chuyển sang thế tiến công.", "Từ tiến công vũ trang chuyển hẳn về đấu tranh chính trị hợp pháp.", "Từ thế tiến công chuyển sang bảo toàn lực lượng lâu dài.", "Từ khởi nghĩa từng phần chuyển ngay sang tổng tiến công trên toàn miền Nam."],
+  dung: 0,
+  viSao: "Đồng khởi đưa cách mạng miền Nam từ thế giữ gìn lực lượng sang thế tiến công.",
+  sai: {
+    1: "Ngược lại. Nghị quyết 15 chủ trương kết hợp đấu tranh chính trị với đấu tranh vũ trang.",
+    2: "Đảo ngược chiều chuyển biến.",
+    3: "Quá mức. Lúc này mới là khởi nghĩa từng phần, chưa phải tổng tiến công."
+  },
+  nguon: [{ t: "sach", p: [128], m: "2.II.1.1", q: "chuyển từ thế giữ gìn lực lượng sang thế tiến công" }]
+},
+{
+  id: "q304", bai: 9, canh: "b9c3", nhan: ["lop"], goc: [{ t: "utex", de: 2, cau: 2 }], nhanDapAn: "dapAnLop",
+  cau: "Biện pháp nào được Chính phủ Việt Nam Dân chủ Cộng hòa phát động ngay sau Cách mạng Tháng Tám để trực tiếp giải quyết nạn mù chữ?",
+  lc: ["Triển khai phổ cập giáo dục tiểu học theo kế hoạch năm năm.", "Mở rộng phong trào Bình dân học vụ trên phạm vi cả nước.", "Thực hiện cải cách giáo dục phổ thông theo mô hình ba cấp.", "Tổ chức phong trào thi đua Trường cấp II Bắc Lý."],
+  dung: 1,
+  viSao: "Chống giặc dốt bằng phong trào toàn dân học chữ quốc ngữ: Bình dân học vụ.",
+  sai: {
+    0: "Đây là kiểu kế hoạch của thời xây dựng miền Bắc sau này, không phải việc cấp bách năm 1945.",
+    2: "Cải cách phổ thông lo việc trường lớp, không trực tiếp xóa mù chữ cho toàn dân.",
+    3: "Nhầm mốc. Phong trào học tập Trường cấp II Bắc Lý thuộc thời miền Bắc xây dựng chủ nghĩa xã hội (1961 - 1965)."
+  },
+  nguon: [{ t: "sach", p: [107], m: "2.I.1.2", q: "toàn dân học chữ quốc ngữ để từng bước xóa bỏ nạn dốt" }, { t: "sach", p: [130, 131], m: "2.II.1.2" }]
+},
+{
+  id: "q305", bai: 11, canh: "b11c2", nhan: ["lop"], goc: [{ t: "utex", de: 2, cau: 3 }], nhanDapAn: "dapAnLop",
+  cau: "Chính cương của Đảng Lao động Việt Nam (1951) xác định động lực cách mạng gồm những lực lượng nào?",
+  lc: ["Công nhân, nông dân, tiểu tư sản, tư sản dân tộc cùng toàn bộ địa chủ phong kiến.", "Công nhân, nông dân, tiểu tư sản, tư sản dân tộc và những thân sĩ yêu nước, tiến bộ.", "Công nhân, nông dân, tiểu tư sản, các thân sĩ yêu nước nhưng không có tư sản dân tộc.", "Công nhân, nông dân, tiểu tư sản, tư sản mại bản và những thân sĩ yêu nước, tiến bộ."],
+  dung: 1,
+  viSao: "Bốn giai cấp là công nhân, nông dân, tiểu tư sản, tư sản dân tộc, cộng thêm thân sĩ yêu nước và tiến bộ.",
+  sai: {
+    0: "Sai ở chữ toàn bộ. Chỉ những địa chủ, thân hào yêu nước và tiến bộ.",
+    2: "Thiếu tư sản dân tộc, một trong bốn giai cấp.",
+    3: "Đổi một chữ: tư sản dân tộc thành tư sản mại bản."
+  },
+  nguon: [{ t: "sach", p: [118], m: "2.I.3.1", q: "ngoài ra còn có những thân sĩ (thân hào, địa chủ) yêu nước và tiến bộ" }]
+},
+{
+  id: "q306", bai: 14, canh: "b14c6", nhan: ["lop"], goc: [{ t: "utex", de: 2, cau: 4 }], nhanDapAn: "dapAnLop",
+  cau: "Trong kháng chiến chống Mỹ, thắng lợi trên mặt trận quân sự và chính trị có quan hệ như thế nào với đấu tranh ngoại giao?",
+  lc: ["Chỉ giúp bảo vệ hậu phương, không ảnh hưởng các quyết định tại bàn đàm phán Paris.", "Phải ngừng đấu tranh quân sự từ khi bắt đầu đàm phán để tạo khả năng đạt thỏa thuận.", "Tạo thế, lực cho đàm phán; kết quả ngoại giao lại tác động thuận lợi tới cuộc đấu tranh trên chiến trường.", "Có vai trò bổ trợ sau cùng; đàm phán ngoại giao giữ vị trí tách biệt với diễn biến quân sự."],
+  dung: 2,
+  viSao: "Thắng trên chiến trường thì có thế trên bàn đàm phán. Đàm phán thắng lợi lại mở thêm cơ hội cho chiến trường.",
+  sai: {
+    0: "Tách rời hai mặt trận. Thực tế thắng lợi năm 1968 buộc Mỹ phải đàm phán.",
+    1: "Ngược lại. Ta vừa đánh, vừa đàm.",
+    3: "Ngoại giao là một mặt trận phối hợp, không đứng riêng khỏi chiến trường."
+  },
+  nguon: [{ t: "sach", p: [138], m: "2.II.2.3", q: "mở ra cục diện vừa đánh, vừa đàm, phát huy sức mạnh tổng hợp để đánh Mỹ" }, { t: "sach", p: [139], m: "2.II.2.3" }, { t: "sach", p: [142], m: "2.II.2.4" }]
+},
+{
+  id: "q307", bai: 13, canh: "b13c1", nhan: ["lop"], goc: [{ t: "utex", de: 2, cau: 5 }, { t: "utex", de: 3, cau: 14 }], nhanDapAn: "dapAnLop",
+  cau: "Một sơ đồ gán nội dung “hai chiến lược cách mạng ở hai miền” cho Đại hội II (1951) và “Chính cương dân tộc dân chủ nhân dân” cho Đại hội III (1960). Cách hiệu chỉnh chính xác là gì?",
+  lc: ["Đại hội III xác lập đường lối hai miền, đồng thời thông qua Chính cương của Đảng Lao động Việt Nam thay thế các văn kiện năm 1951.", "Đại hội II gắn với đường lối hai chiến lược; Đại hội III thông qua Chính cương dân tộc dân chủ nhân dân.", "Đại hội II thông qua Chính cương, đồng thời xác định cách mạng xã hội chủ nghĩa ở miền Bắc và cách mạng dân tộc dân chủ ở miền Nam.", "Đại hội II gắn với Chính cương của Đảng Lao động Việt Nam; Đại hội III xác lập đường lối hai chiến lược cách mạng ở hai miền."],
+  dung: 3,
+  viSao: "Sơ đồ gán ngược. Chính cương là của Đại hội II (1951), hai chiến lược ở hai miền là của Đại hội III (1960).",
+  sai: {
+    0: "Nửa đầu đúng. Nhưng Chính cương là văn kiện của Đại hội II, không phải Đại hội III.",
+    1: "Giữ nguyên lỗi của sơ đồ.",
+    2: "Năm 1951 đất nước chưa tạm chia hai miền, nên chưa thể có đường lối cho từng miền."
+  },
+  nguon: [{ t: "sach", p: [129], m: "2.II.1.2", q: "thực hiện đồng thời hai chiến lược cách mạng khác nhau ở hai miền" }, { t: "sach", p: [117, 118], m: "2.I.3.1" }, { t: "sach", p: [121], m: "2.I.3.3" }]
+},
+{
+  id: "q308", bai: 10, canh: "b10c5", nhan: ["lop"], goc: [{ t: "utex", de: 2, cau: 6 }], nhanDapAn: "dapAnLop",
+  cau: "Chiến thắng Biên giới năm 1950 tạo chuyển biến nổi bật nào trên chiến trường chính Bắc Bộ?",
+  lc: ["Từ kháng chiến trường kỳ chuyển sang kết thúc chiến tranh bằng đàm phán.", "Từ chiến tranh du kích chuyển ngay sang tiến công tổng lực trên cả nước.", "Từ thế bị động phòng ngự sang thế chủ động trên chiến trường chính Bắc Bộ.", "Từ bị chia cắt các căn cứ sang kiểm soát hoàn toàn đồng bằng Bắc Bộ."],
+  dung: 2,
+  viSao: "Sau Biên giới 1950, ta chuyển từ bị động phòng ngự sang chủ động trên chiến trường chính Bắc Bộ.",
+  sai: {
+    0: "Chưa tới lúc đó. Hiệp định kết thúc chiến tranh được ký năm 1954.",
+    1: "Quá mức. Thế chủ động mới giành được ở chiến trường chính Bắc Bộ, chưa phải tổng tiến công cả nước.",
+    3: "Sai địa bàn. Chiến dịch diễn ra dọc biên giới ở Cao Bằng, Lạng Sơn."
+  },
+  nguon: [{ t: "sach", p: [116], m: "2.I.2.1", q: "chuyển từ thế bị động phòng ngự sang thế chủ động trên chiến trường chính Bắc bộ" }, { t: "sach", p: [121], m: "2.I.3.3" }]
+},
+{
+  id: "q309", bai: 11, canh: "b11c6", nhan: ["lop"], goc: [{ t: "utex", de: 2, cau: 7 }], nhanDapAn: "dapAnLop",
+  cau: "Theo Hiệp định Giơnevơ 1954, giới tuyến quân sự tạm thời ở Việt Nam được hiểu theo cách nào?",
+  lc: ["Đường phân chia khu vực tập kết quân, không phải biên giới chính trị hay ranh giới quốc gia.", "Ranh giới nhà nước được xác lập lâu dài cho đến khi có hiệp định thống nhất mới.", "Đường phân chia vùng kinh tế quản lý chung của hai chính quyền ở miền Nam.", "Đường phân chia chủ quyền quốc gia dưới sự quản lý trực tiếp của Liên hợp quốc."],
+  dung: 0,
+  viSao: "Vĩ tuyến 17 chỉ là giới tuyến quân sự tạm thời. Hai miền còn tổng tuyển cử để thống nhất.",
+  sai: {
+    1: "Trái với chữ tạm thời. Tổng tuyển cử được dự định vào tháng 7/1956.",
+    2: "Giới tuyến chia hai miền Bắc - Nam về quân sự, không phải chia vùng kinh tế.",
+    3: "Hiệp định tôn trọng các quyền dân tộc cơ bản của Việt Nam, không chia chủ quyền."
+  },
+  ghiChu: "Sách chỉ ghi giới tuyến quân sự tạm thời, phần không phải biên giới chính trị được suy ra từ đó.",
+  nguon: [{ t: "sach", p: [121], m: "2.I.3.3", q: "vĩ tuyến 17 là giới tuyến quân sự tạm thời" }]
+},
+{
+  id: "q310", bai: 10, canh: "b10c5", nhan: ["lop"], goc: [{ t: "utex", de: 2, cau: 8 }], nhanDapAn: "dapAnLop",
+  cau: "Đặt cạnh nhau hai chiến thắng Việt Bắc (1947) và Biên giới (1950), đâu là cách nhận diện đúng chuyển biến về thế chiến lược?",
+  lc: ["Việt Bắc giúp ta giành thế chủ động trên đồng bằng; Biên giới chủ yếu bảo vệ căn cứ trước cuộc tập kích đường không.", "Việt Bắc bảo vệ căn cứ và làm thất bại đánh nhanh thắng nhanh; Biên giới góp phần đưa ta giành thế chủ động trên chiến trường chính Bắc Bộ.", "Việt Bắc mở đường liên lạc quốc tế; Biên giới lần đầu thành lập Chính phủ Việt Nam Dân chủ Cộng hòa.", "Việt Bắc phá kế hoạch Nava; Biên giới buộc Pháp trực tiếp ký Hiệp định Giơnevơ."],
+  dung: 1,
+  viSao: "Việt Bắc 1947: giữ được căn cứ, phá đánh nhanh thắng nhanh. Biên giới 1950: giành thế chủ động.",
+  sai: {
+    0: "Đảo vai trò. Giành thế chủ động là kết quả của Biên giới.",
+    2: "Mở đường thông thương quốc tế là mục tiêu của Biên giới. Chính phủ thì đã có từ trước đó.",
+    3: "Kế hoạch Nava và Hiệp định Genève thuộc giai đoạn 1953 - 1954."
+  },
+  nguon: [{ t: "sach", p: [116], m: "2.I.2.1", q: "bảo toàn được cơ quan đầu não và căn cứ địa kháng chiến, đánh bại âm mưu, kế hoạch đánh nhanh, thắng nhanh của thực dân Pháp" }, { t: "sach", p: [108], m: "2.I.1.2" }, { t: "sach", p: [120, 121], m: "2.I.3.3" }]
+},
+{
+  id: "q311", bai: 14, canh: "b14c2", nhan: ["lop"], goc: [{ t: "utex", de: 2, cau: 9 }], nhanDapAn: "dapAnLop",
+  cau: "Vì sao từ năm 1965 miền Bắc phải chuyển hướng xây dựng kinh tế khi Mỹ mở rộng chiến tranh phá hoại?",
+  lc: ["Để ưu tiên hoàn thành trọn vẹn kế hoạch 5 năm 1961–1965 trước khi tổ chức lại sản xuất theo điều kiện thời chiến.", "Để tập trung các cơ sở sản xuất ở đô thị lớn, giảm phân tán nguồn lực trong điều kiện phải bảo vệ hậu phương.", "Để vừa tổ chức sản xuất, vừa chiến đấu chống chiến tranh phá hoại và tiếp tục bảo đảm chi viện cho tiền tuyến miền Nam.", "Để chuyển trọng tâm sang các ngành sản xuất phục vụ xuất khẩu, tăng tích lũy ngoại tệ và giảm nhiệm vụ vận tải chi viện."],
+  dung: 2,
+  viSao: "Miền Bắc là hậu phương lớn, nên phải làm cùng lúc ba việc: sản xuất, chiến đấu, chi viện cho miền Nam.",
+  sai: {
+    0: "Chuyển hướng là để thích ứng ngay với chiến tranh, không chờ xong kế hoạch thời bình.",
+    1: "Ngược lại. Nhiều nhà máy phải sơ tán hoặc phân nhỏ để tránh bom.",
+    3: "Chi viện cho tiền tuyến là nhiệm vụ lớn, không hề giảm."
+  },
+  nguon: [{ t: "sach", p: [135], m: "2.II.2.3", q: "quân và dân miền Bắc đã hình thành nhiều cao trào chống Mỹ, cứu nước, vừa sản xuất, vừa chiến đấu" }, { t: "sach", p: [136], m: "2.II.2.3" }]
+},
+{
+  id: "q312", bai: 14, canh: "b14c4", nhan: ["lop"], goc: [{ t: "utex", de: 2, cau: 10 }, { t: "utex", de: 3, cau: 20 }], nhanDapAn: "dapAnLop",
+  cau: "Một bài tổng kết cho rằng Tết Mậu Thân 1968 “không có ý nghĩa chiến lược do chưa đạt toàn bộ mục tiêu đề ra”. Nên hiệu chỉnh kết luận ấy thế nào?",
+  lc: ["Đánh giá chủ yếu bằng khả năng giành và giữ các đô thị; tác động đối với chính sách của Mỹ không quyết định ý nghĩa chiến lược.", "Coi việc Mỹ chấp nhận đàm phán là diễn biến ngoại giao tách khỏi tác động của cuộc tổng tiến công và nổi dậy.", "Cho rằng kết quả quân sự chưa đạt các mục tiêu dự kiến đã khiến Mỹ tăng cường chiến tranh cục bộ từ sau năm 1968.", "Phân biệt hạn chế cụ thể với tác động chiến lược, trong đó có việc Mỹ xuống thang và chấp nhận đàm phán."],
+  dung: 3,
+  viSao: "Có hạn chế, nhưng tác động chiến lược rất lớn: Chiến tranh cục bộ phá sản, Mỹ phải ngừng ném bom miền Bắc và đàm phán.",
+  sai: {
+    0: "Bỏ qua đúng phần làm nên ý nghĩa chiến lược: tác động tới chính sách của Mỹ.",
+    1: "Mỹ chấp nhận đàm phán là do tác động của cuộc tiến công, không phải chuyện tách rời.",
+    2: "Ngược lại. Chiến lược Chiến tranh cục bộ bị phá sản."
+  },
+  nguon: [{ t: "sach", p: [139], m: "2.II.2.3", q: "Mỹ buộc phải chấp nhận đàm phán với Việt Nam từ ngày 13/5/1968 tại Paris" }, { t: "sach", p: [138], m: "2.II.2.3" }]
+},
+{
+  id: "q313", bai: 10, canh: "b10c4", nhan: ["lop"], goc: [{ t: "utex", de: 2, cau: 11 }], nhanDapAn: "dapAnLop",
+  cau: "Trong cuộc tiến công lên Việt Bắc cuối năm 1947, thực dân Pháp trước hết nhằm thực hiện ý đồ chiến lược nào?",
+  lc: ["Tập trung binh lực chiếm Điện Biên Phủ nhằm lập tập đoàn cứ điểm mạnh nhất Đông Dương.", "Giành lại các vị trí ven biển miền Trung nhằm mở tuyến tiếp tế cho quân Pháp tại Lào.", "Kiểm soát hoàn toàn tuyến biên giới Việt – Trung để ngăn cách Việt Nam với các nước xã hội chủ nghĩa.", "Đánh vào căn cứ địa và cơ quan đầu não kháng chiến để nhanh chóng kết thúc chiến tranh."],
+  dung: 3,
+  viSao: "Pháp muốn đánh nhanh, thắng nhanh, nên nhắm vào cơ quan đầu não và căn cứ địa Việt Bắc.",
+  sai: {
+    0: "Nhầm mốc. Điện Biên Phủ thuộc kế hoạch Navarre, năm 1953 - 1954.",
+    1: "Sai địa bàn. Cuộc tiến công này nhắm lên Việt Bắc.",
+    2: "Dễ nhầm vì có nhắc biên giới. Đây không phải mục tiêu trước hết: đánh trúng đầu não mới kết thúc nhanh được chiến tranh."
+  },
+  ghiChu: "Sách không nêu thẳng ý đồ của Pháp, đáp án suy ra từ kết quả chiến dịch mà sách ghi.",
+  nguon: [{ t: "sach", p: [116], m: "2.I.2.1", q: "bảo toàn được cơ quan đầu não và căn cứ địa kháng chiến, đánh bại âm mưu, kế hoạch đánh nhanh, thắng nhanh của thực dân Pháp" }, { t: "sach", p: [115], m: "2.I.2.1" }, { t: "sach", p: [120, 121], m: "2.I.3.3" }]
+},
+{
+  id: "q314", bai: 9, canh: "b9c4", nhan: ["lop"], goc: [{ t: "utex", de: 2, cau: 12 }], nhanDapAn: "dapAnLop",
+  cau: "Thành quả chính trị trực tiếp của cuộc Tổng tuyển cử đầu năm 1946 đối với Nhà nước Việt Nam Dân chủ Cộng hòa là gì?",
+  lc: ["Thiết lập hệ thống chính quyền địa phương độc lập với Quốc hội.", "Hoàn thành thống nhất lãnh thổ bằng tổng tuyển cử tại hai miền.", "Hình thành Quốc hội do nhân dân bầu, tạo cơ sở đại diện và pháp lý cho chính quyền mới.", "Thông qua Hiến pháp chính thức trước khi hình thành Chính phủ liên hiệp."],
+  dung: 2,
+  viSao: "Dân bầu ra Quốc hội, Quốc hội bầu ra Chính phủ chính thức. Chính quyền mới có cơ sở đại diện và pháp lý.",
+  sai: {
+    0: "Chính quyền địa phương nằm trong bộ máy nhà nước chung, không độc lập với Quốc hội.",
+    1: "Nhầm mốc. Tổng tuyển cử thống nhất hai miền là năm 1976.",
+    3: "Sai thứ tự. Chính phủ được bầu ngày 2/3/1946, Hiến pháp tới 9/11/1946 mới thông qua."
+  },
+  nguon: [{ t: "sach", p: [108], m: "2.I.1.2", q: "tổ chức Tổng tuyển cử toàn quốc để bầu ra Quốc hội đầu tiên của nước Việt Nam Dân chủ Cộng hòa" }, { t: "sach", p: [159, 160], m: "3.I.1.1" }]
+},
+{
+  id: "q315", bai: 14, canh: "b14c7", nhan: ["lop"], goc: [{ t: "utex", de: 2, cau: 13 }, { t: "utex", de: 3, cau: 12 }], nhanDapAn: "dapAnLop",
+  cau: "Dự kiến ban đầu là giải phóng miền Nam trong hai năm 1975–1976; sau Tây Nguyên và Huế – Đà Nẵng, Bộ Chính trị quyết định đẩy nhanh tiến công. Nhận xét nào giải thích đúng nhất?",
+  lc: ["Các thắng lợi ở Tây Nguyên và Huế – Đà Nẵng chỉ xác nhận kế hoạch đã có, không ảnh hưởng lớn đến thời điểm kết thúc chiến tranh.", "Các thắng lợi liên tiếp làm thay đổi nhanh tương quan lực lượng và thời cơ, cho phép hạ quyết tâm giải phóng miền Nam trong năm 1975.", "Quyết định đẩy nhanh tiến công chủ yếu xuất phát từ thay đổi mục tiêu chính trị trong kế hoạch hai năm, thay vì diễn biến lực lượng trên chiến trường.", "Quyết tâm giải phóng miền Nam trong năm 1975 được xác định trước các chiến dịch vì Bộ Chính trị đánh giá địch không còn khả năng phòng thủ."],
+  dung: 1,
+  viSao: "Thắng lớn làm thời cơ tới nhanh hơn dự kiến, nên kế hoạch hai năm rút lại trong năm 1975.",
+  sai: {
+    0: "Ngược lại. Chính các thắng lợi này làm thay đổi kế hoạch.",
+    2: "Mục tiêu chính trị không đổi. Cái thay đổi là tình hình trên chiến trường.",
+    3: "Sai thứ tự. Lúc đầu là kế hoạch hai năm, thắng lợi rồi mới quyết định đẩy nhanh."
+  },
+  ghiChu: "Theo sách, quyết định giải phóng trong năm 1975 có từ ngày 18/3, sau thắng lợi Tây Nguyên. Ngày 25/3 bổ sung thêm mốc trước mùa mưa, khi chiến dịch Huế đang diễn ra.",
+  nguon: [{ t: "sach", p: [144], m: "2.II.2.4", q: "Bộ Chính trị bổ sung quyết tâm chiến lược giải phóng miền Nam trước mùa mưa" }, { t: "sach", p: [143], m: "2.II.2.4" }]
+},
+{
+  id: "q316", bai: 14, canh: "b14c1", nhan: ["lop"], goc: [{ t: "utex", de: 2, cau: 14 }, { t: "utex", de: 3, cau: 19 }], nhanDapAn: "dapAnLop",
+  cau: "Một tài liệu mô tả chiến lược “Chiến tranh đặc biệt” (1961–1965) và “Chiến tranh cục bộ” (1965–1968) đều dựa chủ yếu vào quân đội Sài Gòn. Nội dung nào sửa đúng nhận định đó?",
+  lc: ["Chiến tranh cục bộ vẫn chỉ dùng quân đội Sài Gòn, nhưng tăng đáng kể viện trợ, cố vấn và các phương tiện chiến tranh từ Mỹ.", "Chiến tranh đặc biệt chủ yếu dựa quân đội Sài Gòn và cố vấn, phương tiện Mỹ; chiến tranh cục bộ đưa quân Mỹ và đồng minh trực tiếp tham chiến quy mô lớn.", "Chiến tranh đặc biệt đưa quân Mỹ trực tiếp tác chiến quy mô lớn; chiến tranh cục bộ chuyển trách nhiệm tác chiến chủ yếu cho quân đội Sài Gòn.", "Cả hai đều dựa quân Mỹ là lực lượng tiến công chính, nhưng chiến tranh đặc biệt chú trọng bình định nông thôn hơn chiến tranh cục bộ."],
+  dung: 1,
+  viSao: "Chiến tranh đặc biệt: quân Sài Gòn là chính. Chiến tranh cục bộ: quân Mỹ và đồng minh trực tiếp tham chiến.",
+  sai: {
+    0: "Chiến tranh cục bộ có quân viễn chinh Mỹ vào thẳng miền Nam, không chỉ viện trợ.",
+    2: "Đảo ngược hai chiến lược.",
+    3: "Trong Chiến tranh đặc biệt, lực lượng chính là quân đội Sài Gòn, không phải quân Mỹ."
+  },
+  nguon: [{ t: "sach", p: [133], m: "2.II.2.1", q: "ồ ạt đưa quân viễn chinh của Mỹ và các nước đồng minh vào miền Nam" }, { t: "sach", p: [131], m: "2.II.1.2" }]
+},
+{
+  id: "q317", bai: 10, canh: "b10c1", nhan: ["lop"], goc: [{ t: "utex", de: 2, cau: 15 }], nhanDapAn: "dapAnLop",
+  cau: "Sự thay đổi từ chủ trương hòa hoãn với Pháp sang toàn quốc kháng chiến cuối năm 1946 phản ánh cách xử lý quan hệ giữa mục tiêu và sách lược ra sao?",
+  lc: ["Giữ chủ trương thương lượng là hình thức duy nhất, đồng thời tăng cường hoạt động quân sự để gây sức ép.", "Giữ mục tiêu độc lập, chủ quyền nhất quán; lựa chọn hòa hoãn hoặc kháng chiến căn cứ vào hành động thực tế của đối phương.", "Chuyển từ mục tiêu giải phóng dân tộc sang nhiệm vụ xây dựng chế độ mới vì mọi khả năng đàm phán đã hết.", "Điều chỉnh mục tiêu độc lập nhằm đổi lấy thời gian chuẩn bị lâu dài cho một cuộc kháng chiến trong tương lai."],
+  dung: 1,
+  viSao: "Mục tiêu độc lập giữ nguyên. Hòa hay đánh là sách lược, tùy đối phương làm gì. Pháp càng lấn tới thì ta phải kháng chiến.",
+  sai: {
+    0: "Thương lượng chỉ là một cách, không phải cách duy nhất.",
+    2: "Mục tiêu vẫn là giữ độc lập dân tộc, không chuyển sang mục tiêu khác.",
+    3: "Ta nhân nhượng về sách lược, không đem mục tiêu độc lập ra đổi."
+  },
+  nguon: [{ t: "sach", p: [113], m: "2.I.2.1", q: "Chúng ta muốn hòa bình, chúng ta phải nhân nhượng. Nhưng chúng ta càng nhân nhượng, thực dân Pháp càng lấn tới", cua: "Chủ tịch Hồ Chí Minh, Lời kêu gọi toàn quốc kháng chiến" }, { t: "sach", p: [111, 112], m: "2.I.1.2" }]
+},
+{
+  id: "q318", bai: 13, canh: "b13c1", nhan: ["lop"], goc: [{ t: "utex", de: 2, cau: 17 }], nhanDapAn: "dapAnLop",
+  cau: "Theo đường lối được Đại hội III (1960) xác lập, vì sao hai miền thực hiện các nhiệm vụ cách mạng khác nhau nhưng không tách rời?",
+  lc: ["Miền Bắc xây dựng cơ sở vật chất, miền Nam xây dựng quan hệ sản xuất mới để cùng tiến lên công nghiệp hóa.", "Tương quan lực lượng khác nhau nhưng hai miền cùng thực hiện cách mạng dân tộc dân chủ nhân dân trong toàn bộ giai đoạn.", "Hoàn cảnh và nhiệm vụ trực tiếp khác nhau, song hai chiến lược cùng hướng đến giải phóng miền Nam, hòa bình và thống nhất.", "Hai miền có mục tiêu lâu dài riêng và chỉ thống nhất về phương thức đấu tranh ngoại giao."],
+  dung: 2,
+  viSao: "Mỗi miền một nhiệm vụ riêng, nhưng cùng hướng tới một mục tiêu chung.",
+  sai: {
+    0: "Miền Nam còn đang làm cách mạng dân tộc dân chủ nhân dân, chưa xây dựng quan hệ sản xuất mới.",
+    1: "Miền Bắc đã chuyển sang cách mạng xã hội chủ nghĩa.",
+    3: "Hai miền có mục tiêu chung, không chỉ giống nhau về ngoại giao."
+  },
+  nguon: [{ t: "sach", p: [129], m: "2.II.1.2", q: "song trước mắt đều hướng vào mục tiêu chung là giải phóng miền Nam, hòa bình, thống nhất đất nước" }]
+},
+{
+  id: "q319", bai: 12, canh: "b12c4", nhan: ["lop"], goc: [{ t: "utex", de: 2, cau: 19 }], nhanDapAn: "dapAnLop",
+  cau: "Nghị quyết Trung ương 15 (1959) xác định cách mạng miền Nam cần dựa trên sự kết hợp lực lượng nào để giành chính quyền?",
+  lc: ["Lực lượng vũ trang chủ lực phối hợp lực lượng địa phương, đặt đấu tranh chính trị sau khi đã giành chính quyền.", "Lực lượng chính trị quần chúng kết hợp lực lượng vũ trang trong bạo lực cách mạng.", "Lực lượng ngoại giao và đấu tranh nghị trường phối hợp, từng bước thay thế phương thức khởi nghĩa vũ trang.", "Lực lượng chính trị tham gia đấu tranh hợp pháp, đặt đấu tranh vũ trang sau khi các cuộc tổng tuyển cử được thực hiện."],
+  dung: 1,
+  viSao: "Nghị quyết 15: bạo lực cách mạng với hai lực lượng, chính trị và vũ trang.",
+  sai: {
+    0: "Hai hình thức đi cùng nhau, đấu tranh chính trị không để sau.",
+    2: "Ngược lại. Nghị quyết hướng tới khởi nghĩa vũ trang, không thay nó bằng nghị trường.",
+    3: "Không chờ tổng tuyển cử. Đấu tranh vũ trang được kết hợp ngay."
+  },
+  nguon: [{ t: "sach", p: [128], m: "2.II.1.1", q: "sử dụng bạo lực cách mạng với hai lực lượng chính trị và vũ trang, kết hợp đấu tranh chính trị với đấu tranh quân sự" }, { t: "sach", p: [127], m: "2.II.1.1" }]
+},
+{
+  id: "q320", bai: 13, canh: "b13c4", nhan: ["lop"], goc: [{ t: "utex", de: 2, cau: 20 }], nhanDapAn: "dapAnLop",
+  cau: "Trong chiến lược “Chiến tranh đặc biệt”, vì sao hệ thống ấp chiến lược được Mỹ và chính quyền Sài Gòn coi là trọng tâm bình định?",
+  lc: ["Nhằm tập trung quân chiến đấu Mỹ để trực tiếp thay quân đội Sài Gòn giữ địa bàn.", "Nhằm chuyển toàn bộ hoạt động chiến tranh sang miền Bắc để giảm sức ép ở miền Nam.", "Nhằm tạo hành lang quân sự xuyên Đông Dương cho chiến lược “Việt Nam hóa chiến tranh”.", "Nhằm kiểm soát nông thôn, tách lực lượng cách mạng khỏi quần chúng và giành địa bàn."],
+  dung: 3,
+  viSao: "Dồn dân vào ấp là để nắm nông thôn và cắt lực lượng cách mạng khỏi dân.",
+  sai: {
+    0: "Nhầm chiến lược. Đưa quân chiến đấu Mỹ vào là của Chiến tranh cục bộ.",
+    1: "Ấp chiến lược nhằm bình định miền Nam, không phải chuyển chiến tranh ra Bắc.",
+    2: "Nhầm mốc. Việt Nam hóa chiến tranh là của giai đoạn 1969 - 1973."
+  },
+  ghiChu: "Sách ghi ấp chiến lược là quốc sách để bình định miền Nam, ý tách lực lượng cách mạng khỏi dân được suy ra từ đó.",
+  nguon: [{ t: "sach", p: [131], m: "2.II.1.2", q: "triển khai thực hiện kế hoạch bình định miền Nam trong vòng 18 tháng, dự định lập 17.000 ấp chiến lược" }, { t: "sach", p: [132], m: "2.II.1.2" }, { t: "sach", p: [133], m: "2.II.2.1" }, { t: "sach", p: [140], m: "2.II.2.4" }]
+},
+{
+  id: "q321", bai: 18, canh: "b18c5", nhan: ["lop"], goc: [{ t: "utex", de: 3, cau: 1 }], nhanDapAn: "dapAnLop",
+  cau: "Đại hội XIII xác định cặp mục tiêu phát triển đến 2030 và 2045 tương ứng như thế nào?",
+  lc: ["Năm 2030 là nước đang phát triển có công nghiệp hiện đại, thu nhập trung bình cao; năm 2045 trở thành nước phát triển, thu nhập cao.", "Năm 2030 hoàn thành nền kinh tế tự cấp, tự túc; năm 2045 mới bắt đầu quá trình công nghiệp hóa.", "Năm 2030 trở thành nước phát triển, thu nhập cao; năm 2045 là nước đang phát triển có công nghiệp hiện đại.", "Năm 2030 trở thành nước có công nghiệp theo hướng hiện đại, vượt mức thu nhập trung bình thấp; năm 2045 có thu nhập trung bình cao."],
+  dung: 0,
+  viSao: "Năm 2030: công nghiệp hiện đại, thu nhập trung bình cao. Năm 2045: nước phát triển, thu nhập cao.",
+  sai: {
+    1: "Không có mục tiêu tự cấp, tự túc. Công nghiệp hóa đã được đẩy mạnh từ Đại hội VIII.",
+    2: "Đảo ngược hai mốc.",
+    3: "Vượt mức thu nhập trung bình thấp là mục tiêu của năm 2025."
+  },
+  nguon: [{ t: "sach", p: [194], m: "3.II.2.6", q: "Là nước đang phát triển, có công nghiệp hiện đại, thu nhập trung bình cao." }, { t: "sach", p: [193], m: "3.II.2.6" }, { t: "sach", p: [178], m: "3.II.2.1" }, { t: "gt2026", p: [13] }]
+},
+{
+  id: "q322", bai: 17, canh: "b17c4", nhan: ["lop"], goc: [{ t: "utex", de: 3, cau: 2 }], nhanDapAn: "dapAnLop",
+  cau: "So sánh dấu mốc Đại hội VIII (1996) và Đại hội IX (2001), phương án nào phản ánh đúng bước phát triển nhận thức kinh tế?",
+  lc: ["Đại hội VIII chủ trương khoán sản phẩm đến hộ xã viên; Đại hội IX lần đầu chuyển sang quản lý kinh tế hàng hóa.", "Đại hội VIII xác định kinh tế thị trường là mô hình tổng quát; Đại hội IX chuyển sang thực hiện ba chương trình kinh tế lớn.", "Đại hội VIII đẩy mạnh công nghiệp hóa, hiện đại hóa; Đại hội IX xác định mô hình kinh tế thị trường định hướng XHCN.", "Đại hội VIII thông qua Cương lĩnh 2011; Đại hội IX khởi xướng đường lối đổi mới toàn diện."],
+  dung: 2,
+  viSao: "Đại hội VIII: đẩy mạnh công nghiệp hóa, hiện đại hóa. Đại hội IX: gọi tên mô hình kinh tế thị trường định hướng xã hội chủ nghĩa.",
+  sai: {
+    0: "Nhầm mốc. Khoán đến hộ xã viên là Nghị quyết 10 năm 1988.",
+    1: "Đảo và nhầm mốc. Ba chương trình kinh tế lớn là của Đại hội VI.",
+    3: "Nhầm mốc. Cương lĩnh 2011 là của Đại hội XI, khởi xướng đổi mới là Đại hội VI."
+  },
+  nguon: [{ t: "sach", p: [181], m: "3.II.2.2", q: "coi đây là mô hình kinh tế tổng quát của nước ta trong thời kỳ quá độ đi lên chủ nghĩa xã hội" }, { t: "sach", p: [178], m: "3.II.2.1" }, { t: "sach", p: [170, 172], m: "3.II.1.1" }, { t: "sach", p: [187, 188], m: "3.II.2.4" }]
+},
+{
+  id: "q323", bai: 15, canh: "b15c8", nhan: ["lop"], goc: [{ t: "utex", de: 3, cau: 3 }], nhanDapAn: "dapAnLop",
+  cau: "Kết luận của Bộ Chính trị tháng 8/1986 về quan điểm kinh tế tập trung đổi mới trên ba mặt lớn nào?",
+  lc: ["Bố trí cơ cấu sản xuất, cải tạo xã hội chủ nghĩa và cơ chế quản lý kinh tế.", "Cơ chế quản lý giá, cải cách chế độ tiền lương và đổi mới công tác ngân hàng.", "Giá cả, tiền lương và tiền tệ trong hệ thống phân phối lưu thông.", "Cơ cấu sản xuất, chính sách tiền tệ và tổ chức bộ máy quản lý nhà nước."],
+  dung: 0,
+  viSao: "Ba mặt: cơ cấu sản xuất, cải tạo xã hội chủ nghĩa, cơ chế quản lý kinh tế.",
+  sai: {
+    1: "Chỉ là các chuyện giá, lương, ngân hàng, hẹp hơn nhiều.",
+    2: "Dễ nhầm nhất. Giá, lương, tiền là của Hội nghị Trung ương 8 khóa V (6/1985).",
+    3: "Đúng ý đầu, sai hai ý sau."
+  },
+  nguon: [{ t: "sach", p: [169], m: "3.I.2.2", q: "đồng thời cũng là bước quyết định cho sự ra đời của đường lối đổi mới của Đảng" }, { t: "sach", p: [168], m: "3.I.2.2" }]
+},
+{
+  id: "q324", bai: 16, canh: "b16c5", nhan: ["lop"], goc: [{ t: "utex", de: 3, cau: 6 }], nhanDapAn: "dapAnLop",
+  cau: "Cương lĩnh năm 1991 được Đại hội VII thông qua xác định bao nhiêu đặc trưng của xã hội xã hội chủ nghĩa và bao nhiêu phương hướng xây dựng?",
+  lc: ["Tám đặc trưng và bảy phương hướng lớn.", "Tám đặc trưng và tám phương hướng lớn.", "Sáu đặc trưng và bảy phương hướng lớn.", "Sáu đặc trưng và tám phương hướng lớn."],
+  dung: 2,
+  viSao: "Cương lĩnh năm 1991: 6 đặc trưng, 7 phương hướng. Mỗi con số năm 2011 đều lên thành 8.",
+  sai: {
+    0: "Tám đặc trưng là của Cương lĩnh năm 2011.",
+    1: "Cả hai con số đều là của Cương lĩnh năm 2011.",
+    3: "Đúng 6 đặc trưng, nhưng 8 phương hướng là của năm 2011."
+  },
+  nguon: [{ t: "sach", p: [173], m: "3.II.1.2", q: "Cương lĩnh cũng đã chỉ ra 7 phương hướng lớn xây dựng chủ nghĩa xã hội ở nước ta" }, { t: "sach", p: [188], m: "3.II.2.4" }]
+},
+{
+  id: "q325", bai: 18, canh: "b18c4", nhan: ["lop"], goc: [{ t: "utex", de: 3, cau: 7 }], nhanDapAn: "dapAnLop",
+  cau: "Việc Trung ương khóa XII xác định kinh tế tư nhân trở thành một động lực quan trọng của kinh tế thị trường định hướng XHCN phản ánh điều chỉnh nhận thức nào?",
+  lc: ["Tập trung phát triển kinh tế tư nhân trong ngành dịch vụ, trong khi các ngành sản xuất công nghiệp vẫn gắn với khu vực nhà nước.", "Thừa nhận kinh tế tư nhân là bộ phận cấu thành của kinh tế quốc dân nhưng chưa xác định vai trò động lực phát triển của khu vực này.", "Coi khu vực tư nhân là lực lượng chủ đạo thay kinh tế nhà nước trong các ngành then chốt của nền kinh tế.", "Thừa nhận và thúc đẩy khu vực tư nhân như một nguồn động lực phát triển trong thể chế kinh tế thị trường định hướng XHCN."],
+  dung: 3,
+  viSao: "Bước tiến là từ chỗ thừa nhận sang chỗ coi kinh tế tư nhân là một động lực quan trọng.",
+  sai: {
+    0: "Nghị quyết không giới hạn kinh tế tư nhân trong ngành dịch vụ.",
+    1: "Đây là mức nhận thức của khóa IX (2002): bộ phận cấu thành quan trọng.",
+    2: "Quá mức. Một động lực quan trọng, không phải lực lượng chủ đạo thay kinh tế nhà nước."
+  },
+  ghiChu: "Cập nhật 2026: Nghị quyết 68 (4/5/2025) nâng lên thành “một động lực quan trọng nhất của nền kinh tế quốc gia”.",
+  nguon: [{ t: "sach", p: [192], m: "3.II.2.5", q: "Phát triển kinh tế tư nhân trở thành một động lực quan trọng của nền kinh tế thị trường định hướng xã hội chủ nghĩa." }, { t: "sach", p: [182], m: "3.II.2.2" }, { t: "gt2026", p: [3] }]
+},
+{
+  id: "q326", bai: 19, canh: "b19c5", nhan: ["lop"], goc: [{ t: "utex", de: 3, cau: 8 }], nhanDapAn: "dapAnLop",
+  cau: "Theo mục tiêu đến năm 2030 của Đại hội XIV, GDP bình quân đầu người của Việt Nam dự kiến đạt khoảng bao nhiêu USD?",
+  lc: ["Khoảng 6.500 USD/người.", "Khoảng 7.500 USD/người.", "Khoảng 8.500 USD/người.", "Khoảng 9.500 USD/người."],
+  dung: 2,
+  viSao: "Đến năm 2030, GDP bình quân đầu người khoảng 8.500 USD, đi cùng tăng trưởng từ 10%/năm trở lên.",
+  sai: {
+    0: "Thấp hơn chỉ tiêu trong văn kiện.",
+    1: "Cũng thấp hơn chỉ tiêu. Con số cần nhớ là 8.500.",
+    3: "Cao hơn chỉ tiêu trong văn kiện."
+  },
+  nguon: [{ t: "gt2026", p: [12], q: "GDP bình quân đầu người đến năm 2030 đạt khoảng" }, { t: "gt2026", p: [13], q: "8.500 USD." }]
+},
+{
+  id: "q327", bai: 18, canh: "b18c2", nhan: ["lop"], goc: [{ t: "utex", de: 3, cau: 9 }], nhanDapAn: "dapAnLop",
+  cau: "Quan điểm về tiến bộ, công bằng xã hội trong thời kỳ đổi mới được hiểu phù hợp nhất như thế nào?",
+  lc: ["Coi công bằng trong phân phối là điều kiện thay thế mục tiêu nâng cao năng suất lao động và hiệu quả kinh tế.", "Gắn thực hiện tiến bộ, công bằng với từng bước và từng chính sách phát triển, không tách khỏi tăng trưởng kinh tế.", "Tập trung tăng trưởng trước rồi dùng ngân sách điều chỉnh bất bình đẳng vào cuối kỳ kế hoạch.", "Ưu tiên chính sách xã hội độc lập với chính sách tăng trưởng, chỉ ghép hai mục tiêu khi đã ổn định kinh tế."],
+  dung: 1,
+  viSao: "Công bằng đi cùng tăng trưởng ngay trong từng bước, không đợi giàu rồi mới lo.",
+  sai: {
+    0: "Công bằng không thay thế được năng suất và hiệu quả.",
+    2: "Giàu trước, công bằng sau là trái với quan điểm này.",
+    3: "Tách riêng rồi mới ghép lại cũng là không gắn kết."
+  },
+  nguon: [{ t: "sach", p: [189], m: "3.II.2.4", q: "phải coi trọng việc kết hợp chặt chẽ giữa tăng trưởng kinh tế với thực hiện tiến bộ và công bằng xã hội" }]
+},
+{
+  id: "q328", bai: 16, canh: "b16c3", nhan: ["lop"], goc: [{ t: "utex", de: 3, cau: 10 }], nhanDapAn: "dapAnLop",
+  cau: "Điểm khác nhau quan trọng giữa Chỉ thị 100 (1981) và Nghị quyết 10 (1988) trong khoán nông nghiệp là gì?",
+  lc: ["Cả hai đều khoán sản phẩm trực tiếp đến hộ gia đình; khác biệt chỉ là cách phân phối lại phần sản phẩm vượt khoán.", "Chỉ thị 100 mở khoán sản phẩm đến nhóm và người lao động; Nghị quyết 10 mở rộng khoán đến nhóm hộ và hộ xã viên.", "Chỉ thị 100 mở khoán trực tiếp đến hộ xã viên; Nghị quyết 10 chuyển trọng tâm sang khoán theo nhóm lao động trong hợp tác xã.", "Chỉ thị 100 khoán đến nhóm lao động; Nghị quyết 10 chuyển chủ thể nhận khoán trở lại hợp tác xã thay vì hộ xã viên."],
+  dung: 1,
+  viSao: "Khoán 100: tới nhóm và người lao động. Khoán 10: tới nhóm hộ và hộ xã viên.",
+  sai: {
+    0: "Chỉ thị 100 chưa khoán tới hộ, nên khác biệt không chỉ ở phần vượt khoán.",
+    2: "Đảo ngược hai văn bản.",
+    3: "Nghị quyết 10 đưa khoán tới hộ, không kéo ngược về hợp tác xã."
+  },
+  nguon: [{ t: "sach", p: [172], m: "3.II.1.1", q: "khoán sản phẩm cuối cùng đến nhóm hộ và hộ xã viên (gọi tắt là Khoán 10)" }, { t: "sach", p: [165], m: "3.I.1.2", q: "khoán sản phẩm đến nhóm và người lao động trong các hợp tác xã nông nghiệp" }]
+},
+{
+  id: "q329", bai: 17, canh: "b17c5", nhan: ["lop"], goc: [{ t: "utex", de: 3, cau: 11 }], nhanDapAn: "dapAnLop",
+  cau: "Hội nghị Trung ương 5 khóa IX (2002) xác định vị trí của kinh tế tư nhân trong nền kinh tế quốc dân như thế nào?",
+  lc: ["Là bộ phận cấu thành quan trọng của nền kinh tế quốc dân; phát triển kinh tế tư nhân là vấn đề chiến lược lâu dài.", "Là bộ phận của kinh tế tập thể, chủ yếu phát triển thông qua mô hình hợp tác xã tại địa phương.", "Được xác định là một động lực quan trọng của nền kinh tế thị trường định hướng xã hội chủ nghĩa, thay thế nhận định về tính chiến lược lâu dài.", "Là nguồn lực bổ trợ trong ngắn hạn, được mở rộng khi kinh tế tập thể chưa đáp ứng đủ nhu cầu sản xuất."],
+  dung: 0,
+  viSao: "Khóa IX: bộ phận cấu thành quan trọng, vấn đề chiến lược lâu dài.",
+  sai: {
+    1: "Kinh tế tư nhân và kinh tế tập thể là hai thành phần khác nhau.",
+    2: "Nhầm mốc. Một động lực quan trọng là của khóa XII (5/2017), và cũng không thay cho tính lâu dài.",
+    3: "Ngược lại. Đây là vấn đề lâu dài, không phải tạm thời."
+  },
+  nguon: [{ t: "sach", p: [182], m: "3.II.2.2", q: "coi kinh tế tư nhân là bộ phận cấu thành quan trọng của nền kinh tế quốc dân" }, { t: "sach", p: [192], m: "3.II.2.5" }]
+},
+{
+  id: "q330", bai: 16, canh: "b16c2", nhan: ["lop"], goc: [{ t: "utex", de: 3, cau: 13 }], nhanDapAn: "dapAnLop",
+  cau: "Về cơ chế quản lý kinh tế, nội dung nào làm rõ tính chất đổi mới của Đại hội VI so với mô hình tập trung quan liêu, bao cấp?",
+  lc: ["Giữ chế độ bao cấp ở doanh nghiệp nhà nước và giao cơ chế thị trường riêng cho kinh tế hộ.", "Chuyển sang hạch toán kinh doanh, kết hợp kế hoạch với thị trường, phát huy các thành phần kinh tế.", "Duy trì giao nộp, cấp phát là cơ chế chính và chỉ cải tiến khâu phân phối sản phẩm.", "Chuyển toàn bộ quyền điều hành kinh tế cho thị trường, loại bỏ chức năng quản lý của Nhà nước."],
+  dung: 1,
+  viSao: "Bỏ tập trung quan liêu, bao cấp. Chuyển sang hạch toán, kinh doanh, kết hợp kế hoạch với thị trường, nhiều thành phần kinh tế.",
+  sai: {
+    0: "Bao cấp bị xóa bỏ, không giữ lại riêng cho doanh nghiệp nhà nước.",
+    2: "Giao nộp, cấp phát chính là cách làm cũ cần bỏ.",
+    3: "Quá mức. Vẫn kết hợp kế hoạch với thị trường, Nhà nước không buông quản lý."
+  },
+  nguon: [{ t: "sach", p: [170], m: "3.II.1.1", q: "xóa bỏ cơ chế tập trung quan liêu, hành chính, bao cấp chuyển sang hạch toán, kinh doanh, kết hợp kế hoạch với thị trường" }]
+},
+{
+  id: "q331", bai: 17, canh: "b17c6", nhan: ["lop"], goc: [{ t: "utex", de: 3, cau: 15 }], nhanDapAn: "dapAnLop",
+  cau: "Đại hội X (2006) bổ sung hai đặc trưng của xã hội xã hội chủ nghĩa so với Cương lĩnh 1991, trong đó có đặc trưng nào về tổ chức quyền lực?",
+  lc: ["Có Nhà nước pháp quyền xã hội chủ nghĩa của nhân dân, do nhân dân, vì nhân dân, dưới sự lãnh đạo của Đảng.", "Có nền văn hóa tiên tiến, đậm đà bản sắc dân tộc, làm nền tảng tinh thần của xã hội.", "Các dân tộc trong cộng đồng Việt Nam bình đẳng, đoàn kết, tương trợ và giúp đỡ nhau.", "Có quan hệ hữu nghị và hợp tác với nhân dân tất cả các nước trên thế giới."],
+  dung: 0,
+  viSao: "Hai đặc trưng mới: dân giàu, nước mạnh, công bằng, dân chủ, văn minh; và có Nhà nước pháp quyền. Hỏi về tổ chức quyền lực thì chọn cái thứ hai.",
+  sai: {
+    1: "Đặc trưng về văn hóa đã có từ Cương lĩnh năm 1991.",
+    2: "Đặc trưng về các dân tộc đã có từ Cương lĩnh năm 1991.",
+    3: "Đặc trưng về quan hệ quốc tế đã có từ Cương lĩnh năm 1991."
+  },
+  nguon: [{ t: "sach", p: [184], m: "3.II.2.3", q: "có Nhà nước pháp quyền xã hội chủ nghĩa của nhân dân, do nhân dân, vì nhân dân, dưới sự lãnh đạo của Đảng Cộng sản" }, { t: "sach", p: [173], m: "3.II.1.2" }]
+},
+{
+  id: "q332", bai: 19, canh: "b19c4", nhan: ["lop"], goc: [{ t: "utex", de: 3, cau: 17 }], nhanDapAn: "dapAnLop",
+  cau: "Bài học “dân là gốc” được Đại hội XIV nhấn mạnh khi tổng kết 40 năm đổi mới cần hiểu như thế nào trong lãnh đạo và đánh giá phát triển?",
+  lc: ["Khuyến khích người dân phản hồi sau khi chính sách được triển khai, tránh để việc tham gia quá sớm ảnh hưởng đến hiệu lực điều hành.", "Nhân dân vừa là mục tiêu, chủ thể và động lực; phát huy quyền làm chủ và lấy sự hài lòng, tín nhiệm của người dân làm tiêu chí đánh giá.", "Đề cao hiệu quả chỉ đạo của bộ máy, lấy kết quả hoàn thành chỉ tiêu phát triển làm thước đo bao quát nhất đối với lợi ích của nhân dân.", "Bảo đảm quyền thụ hưởng thành quả phát triển, còn quyền tham gia xây dựng và giám sát chính sách thuộc các tổ chức đại diện."],
+  dung: 1,
+  viSao: "Dân vừa là mục tiêu, vừa là động lực. Phát triển được đo cả bằng sự hài lòng và hạnh phúc của người dân.",
+  sai: {
+    0: "Đẩy người dân ra sau khi chính sách đã xong là trái tinh thần này.",
+    2: "Văn kiện nói rõ: không chỉ đo bằng tốc độ tăng trưởng hay chỉ tiêu.",
+    3: "Người dân là động lực của đổi mới, không chỉ hưởng thành quả."
+  },
+  nguon: [{ t: "gt2026", p: [16], q: "Phát triển không chỉ được đo bằng tốc độ tăng trưởng mà còn bằng chất lượng sống, sự hài lòng và hạnh phúc của người dân." }]
+},
+{
+  id: "q333", bai: 17, canh: "b17c4", nhan: ["lop"], goc: [{ t: "utex", de: 3, cau: 18 }], nhanDapAn: "dapAnLop",
+  cau: "Tại Đại hội IX, xây dựng kinh tế độc lập, tự chủ có quan hệ như thế nào với chủ động hội nhập kinh tế quốc tế?",
+  lc: ["Ưu tiên xây dựng đủ năng lực sản xuất trong nước rồi mới triển khai hội nhập kinh tế quốc tế theo chiều sâu.", "Xem kinh tế độc lập, tự chủ chủ yếu là duy trì cân bằng xuất nhập khẩu, còn hội nhập chỉ phục vụ mục tiêu mở rộng thị trường.", "Củng cố nội lực và sức cạnh tranh để chủ động hội nhập, đồng thời tận dụng nguồn lực bên ngoài.", "Đẩy nhanh thu hút vốn, công nghệ và thị trường từ bên ngoài làm nguồn lực thay thế cho việc củng cố sức cạnh tranh nội địa."],
+  dung: 2,
+  viSao: "Trong khỏe thì mới hội nhập chủ động được. Vừa phát huy nội lực, vừa tranh thủ bên ngoài.",
+  sai: {
+    0: "Không chờ xong trong nước rồi mới hội nhập. Hai việc đi cùng nhau.",
+    1: "Hiểu quá hẹp cả hai vế.",
+    3: "Nguồn lực bên ngoài hỗ trợ, không thay thế được nội lực."
+  },
+  ghiChu: "Sách không trả lời nguyên văn. Câu về nội lực và ngoại lực nằm trong các bài học mà Đại hội X rút ra.",
+  nguon: [{ t: "sach", p: [182], m: "3.II.2.2", q: "Mở rộng quan hệ đối ngoại, chủ động hội nhập kinh tế quốc tế." }, { t: "sach", p: [184], m: "3.II.2.3", q: "phát huy cao độ nội lực, đồng thời ra sức tranh thủ ngoại lực" }]
 }
 ];

@@ -6,6 +6,7 @@ LSD.nguon = {
   sach: { ten: "Lịch sử Đảng Cộng sản Việt Nam (sách tham khảo, 2025)", lechTrangIn: -1 },
   decuong: { ten: "90 câu trắc nghiệm mẫu Lịch sử Đảng" },
   lop: { ten: "Trắc nghiệm trên lớp" },
+  utex: { ten: "Bài kiểm tra trên hệ thống UTEX" },
   gt2026: { ten: "Giáo trình Lịch sử Đảng, cập nhật Đại hội XIV (2026)", lechTrangIn: 360 },
   slide2: { ten: "Bài giảng 2: Chương nhập môn" },
   slide3: { ten: "Bài giảng 3: Hoàn cảnh lịch sử ra đời của Đảng" },
