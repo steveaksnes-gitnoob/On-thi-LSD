@@ -8,7 +8,7 @@
     ["on-tap", "Ôn tập", "M4 8h12v12H4zM8 8V4h12v12h-4", []]
   ];
   const nut = MUC.map(([m, ten, d]) => h("a", { href: "#/" + m }, W.bieuTuong(d), h("span", {}, ten)));
-  W.them(dh, nut);
+  W.them(dh, [nut, W.ghiChu.nut]);
 
   let lanDau = true;
   function chay() {

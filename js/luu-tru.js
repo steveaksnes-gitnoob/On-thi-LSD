@@ -65,7 +65,7 @@
   };
 
   L.xuat = function () {
-    const a = W.h("a", { href: URL.createObjectURL(new Blob([JSON.stringify(L.d, null, 1)], { type: "application/json" })), download: "sao-luu-lich-su-dang-" + new Date().toISOString().slice(0, 10) + ".json" });
+    const a = W.h("a", { href: URL.createObjectURL(new Blob([JSON.stringify(Object.assign({}, L.d, { ghiChu: W.ghiChu.xuat() }), null, 1)], { type: "application/json" })), download: "sao-luu-lich-su-dang-" + new Date().toISOString().slice(0, 10) + ".json" });
     document.body.append(a); a.click(); a.remove();
     setTimeout(() => URL.revokeObjectURL(a.href), 5000);
   };
