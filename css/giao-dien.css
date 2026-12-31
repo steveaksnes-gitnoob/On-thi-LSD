@@ -180,10 +180,12 @@ main { max-width: 1040px; margin: 0 auto; padding: 20px 16px 40px; }
 .doan-lc, .ds-lc { display: grid; gap: 8px; margin: 10px 0 12px; }
 .dieu-khien { display: flex; gap: 8px; margin-top: auto; padding-top: 10px; }
 .dieu-khien .chinh, .dieu-khien .nut:disabled { flex: 1; }
+.dieu-khien.ba { flex-wrap: wrap; } .dieu-khien.ba .nut { padding-inline: 11px; } .dieu-khien.ba a { flex: 1 1 auto; } .dieu-khien.ba a.chinh { flex-basis: 100%; }
 .can-nho { margin: 22px 0 8px; border-left: 5px solid var(--vang); padding: 2px 0 2px 14px; }
 .can-nho h2 { margin: 0; font-size: 1.05rem; }
 .can-nho p { margin: 4px 0 0; font-size: 1.05rem; max-width: 70ch; }
 .lop-sau { margin: 10px 0; }
+.sang-chang { margin-top: 22px; }
 .cuoi-bai { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
 
 /* Lựa chọn trả lời */

@@ -204,12 +204,16 @@
     }));
     ve("");
     const theoBai = LSD.baiHoc.map(b => [b, l.ds.filter(q => W.cau[q].bai === b.id)]).filter(x => x[1].length);
+    // Luyện xong một bài hoặc một chặng: mời học tiếp. Đề trộn nhiều chặng và "Làm lại câu sai" thì không.
+    const cungChang = l.kieu === "luyen" && l.ten !== "Làm lại câu sai" && new Set(theoBai.map(x => W.changCua(x[0].id))).size === 1;
+    const noi = cungChang && W.sauBai(theoBai[theoBai.length - 1][0].id);
     return { ten: "Kết quả", than: [
       h("h1", { tabindex: "-1" }, l.ten),
       h("div", { class: "diem" }, h("strong", {}, dung.length + "/" + l.ds.length), h("p", {}, "câu đúng", h("small", {}, "Làm trong " + W.phutGiay(l.giay) + ", lúc " + W.ngay(l.luc)))),
       h("ul", { class: "theo-bai" }, theoBai.map(([b, q]) => { const d = q.filter(x => dung.includes(x)).length; return h("li", {}, h("a", { href: "#/bai/" + b.id + "/1" }, "Bài " + b.id + ". " + b.ten), h("span", {}, d + "/" + q.length + " đúng")); })),
       h("div", { class: "hang-nut" },
         dung.length < l.ds.length && h("a", { class: "nut chinh", href: "#/luyen/lai/" + l.id }, "Làm lại câu sai"),
+        noi && h("a", { class: "nut" + (dung.length < l.ds.length ? "" : " chinh"), href: noi.link }, noi.chu),
         h("a", { class: "nut", href: "#/luyen" }, "Về trang luyện đề")),
       h("h2", {}, "Xem lại từng câu"),
       W.chonMot("Lọc câu", [["", "Tất cả " + l.ds.length], ["sai", "Sai " + sai.length], ["trong", "Bỏ trống " + trong.length]], "", ve),

@@ -111,13 +111,14 @@
   W.trang.chang = function (ma, muc, mo) {
     const ch = LSD.chang.find(c => String(c.id) === ma);
     if (!ch || ch.ngoai || !W.baiCua(ch).length) return null;
-    const goc = W.linkChang(ch), tg = muc === "thoi-gian";
+    const goc = W.linkChang(ch), tg = muc === "thoi-gian", sau = W.sauChang(ch), het = canhCua(ch).every(c => luu.d.canhXem[c.id]);
     return { ten: (tg ? "Dòng thời gian, " : "") + ch.nhan, cuon: tg && mo, than: [
       h("p", { class: "duong-dan" }, h("a", { href: "#/hanh-trinh" }, "Hành trình"), " / " + ch.nhan),
       h("p", { class: "moc-lon" }, ch.moc),
       h("h1", { tabindex: "-1" }, ch.ten),
       W.tab("Cách xem", [[goc, "Bài học"], [goc + "/thoi-gian", "Dòng thời gian"]], tg ? goc + "/thoi-gian" : goc),
-      tg ? thoiGian(ch, mo) : dsBai(ch)] };
+      tg ? thoiGian(ch, mo) : dsBai(ch),
+      sau && h("p", { class: "sang-chang" }, h("a", { class: "nut" + (het ? " chinh" : ""), href: sau.link }, sau.chu))] };
   };
 
   function dsBai(ch) {
@@ -125,7 +126,7 @@
     return [h("ol", { class: "duong" }, W.baiCua(ch).map(b => {
       const x = soXem(b.canh), hoc = luu.d.daHoc[b.id];
       return h("li", { class: hoc ? "da-hoc" : null },
-        h("a", { href: "#/bai/" + b.id + "/" + (Math.max(0, b.canh.findIndex(c => !luu.d.canhXem[c.id])) + 1) },
+        h("a", { href: W.linkBai(b) },
           h("span", { class: "duong-moc" }, "Bài " + b.id + ", " + b.moc),
           h("strong", {}, b.ten),
           h("span", { class: "duong-cau" }, b.cauMo),
@@ -166,6 +167,7 @@
     if (W.ngoaiHanhTrinh(b.id)) return W.trang["nhap-mon"](...W.canh[(b.canh[so - 1] || b.canh[0]).id].link.split("/").slice(2)); // link cũ của phần nhập môn
     const i = Math.min(b.canh.length, Math.max(1, parseInt(so, 10) || 1)) - 1, c = b.canh[i], ch = W.changCua(b.id);
     const sau = b.canh[i + 1], soCau = LSD.cauHoi.filter(q => q.bai === b.id).length;
+    const lam = { chu: "Làm " + soCau + " câu hỏi bài này", link: "#/luyen/bai/" + b.id }, noi = sau ? null : W.sauBai(b.id);
     if (luu.d.ganNhat !== c.id) { luu.d.ganNhat = c.id; luu.ghi(); }
     const chip = h("nav", { class: "chip-canh", "aria-label": "Các cảnh trong bài" }, b.canh.map((x, k) =>
       h("a", { href: "#/bai/" + b.id + "/" + (k + 1), "aria-current": k === i ? "step" : null, class: luu.d.canhXem[x.id] ? "da-xem" : null, "aria-label": "Cảnh " + (k + 1) + ": " + x.ten + (luu.d.canhXem[x.id] ? ", đã xem" : ""), title: x.ten }, k + 1)));
@@ -183,7 +185,8 @@
         h("p", { class: "moc-lon" }, c.moc),
         h("h1", { tabindex: "-1" }, c.ten, c.trongTam && [" ", W.trongTam()], c.capNhat && [" ", h("span", { class: "cap-nhat" }, "Cập nhật 2026")])),
       W.sanKhau(c.id, {
-        tiep: sau ? { chu: "Cảnh tiếp: " + sau.ten, link: "#/bai/" + b.id + "/" + (i + 2) } : { chu: "Làm " + soCau + " câu hỏi bài này", link: "#/luyen/bai/" + b.id },
+        tiep: sau ? { chu: "Cảnh tiếp: " + sau.ten, link: "#/bai/" + b.id + "/" + (i + 2) } : noi || lam,
+        phu: noi && lam, // cuối bài: mời làm câu hỏi, bên cạnh nút sang bài hoặc sang chặng
         xong: () => { if (!luu.d.canhXem[c.id]) { luu.d.canhXem[c.id] = 1; luu.ghi(); chip.children[i].classList.add("da-xem"); } }
       }),
       h("section", { class: "can-nho" }, h("h2", {}, "Cần nhớ"), h("p", {}, c.lop1)),
@@ -194,7 +197,8 @@
           c.ghiChu && h("p", { class: "ghi" }, c.ghiChu)]),
         W.moThem("Nguồn", () => W.nguon(c.nguon))),
       !sau && b.chuaDu && h("p", { class: "ghi" }, b.chuaDu),
-      h("div", { class: "cuoi-bai" }, nutHoc, h("a", { class: "nut", href: "#/luyen/bai/" + b.id }, "Câu hỏi bài này (" + soCau + ")"))
+      h("div", { class: "cuoi-bai" }, nutHoc, h("a", { class: "nut", href: "#/luyen/bai/" + b.id }, "Câu hỏi bài này (" + soCau + ")"),
+        noi && h("a", { class: "nut", href: noi.link }, noi.chu))
     ) };
   };
 })();

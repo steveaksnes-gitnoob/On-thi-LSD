@@ -41,6 +41,14 @@
   W.changCua = bai => LSD.chang.find(ch => ch.bai.includes(+bai));
   W.baiCua = ch => ch.bai.map(b => W.bai[b]).filter(Boolean);
   W.linkChang = ch => ch.ngoai ? "#/nhap-mon" : "#/chang/" + ch.id;
+  // Học xong bài này thì đi đâu: bài kế trong chặng, hết chặng thì sang chặng sau, hết chặng cuối thì null.
+  // Mở bài ở cảnh chưa xem đầu tiên, giống khi bấm từ danh sách bài.
+  W.linkBai = b => "#/bai/" + b.id + "/" + (Math.max(0, b.canh.findIndex(c => !W.luu.d.canhXem[c.id])) + 1);
+  W.sauBai = bai => {
+    const ch = W.changCua(bai), ds = W.baiCua(ch), b = ds[ds.findIndex(x => x.id === +bai) + 1];
+    return b ? { chu: "Bài tiếp: " + b.ten, link: W.linkBai(b) } : W.sauChang(ch);
+  };
+  W.sauChang = ch => { const s = LSD.chang.slice(LSD.chang.indexOf(ch) + 1).find(c => W.baiCua(c).length); return s ? { chu: "Sang " + s.nhan + ": " + s.ten, link: W.linkChang(s) } : null; };
   W.ngoaiHanhTrinh = bai => W.changCua(bai).ngoai === true;
   W.cau = Object.fromEntries(LSD.cauHoi.map(q => [q.id, q]));
 

@@ -2,7 +2,7 @@
 (function () {
   const { h, thay } = W;
 
-  // o.tiep: { chu, link } cho nút ở bước cuối. o.xong(): gọi khi tới bước cuối.
+  // o.tiep, o.phu: { chu, link } cho nút chính và nút phụ ở bước cuối. o.xong(): gọi khi tới bước cuối.
   W.sanKhau = function (id, o) {
     const d = LSD.canhDong[id], n = d.buoc.length, traLoi = {};
     let i = 0, daXong = false;
@@ -26,8 +26,9 @@
     const lui = h("button", { type: "button", class: "nut", onclick: () => di(i - 1) }, "Lùi");
     const tiep = h("button", { type: "button", class: "nut chinh", onclick: () => di(i + 1) }, "Bước tiếp");
     const sang = o.tiep && h("a", { class: "nut chinh", href: o.tiep.link }, o.tiep.chu);
+    const phu = o.phu && h("a", { class: "nut", href: o.phu.link }, o.phu.chu);
     const lai = h("button", { type: "button", class: "nut", onclick: () => { for (const k in traLoi) delete traLoi[k]; di(0); } }, "Xem lại");
-    const dieuKhien = h("div", { class: "dieu-khien" }, lui, lai, tiep, sang);
+    const dieuKhien = h("div", { class: "dieu-khien" + (phu ? " ba" : "") }, lui, lai, phu, tiep, sang);
 
     function trangThai() {
       const v = {}, hien = new Set();
@@ -102,15 +103,31 @@
       tiep.hidden = cuoi; tiep.disabled = cho;
       tiep.textContent = cho ? "Chọn một đáp án để xem tiếp" : "Bước tiếp";
       lai.hidden = !cuoi || cho; if (cuoi && !cho) lui.hidden = true;
-      if (sang) sang.hidden = !cuoi || cho;
+      for (const x of [sang, phu]) if (x) x.hidden = !cuoi || cho;
       if (cuoi && cho) { tiep.hidden = false; }
       if (cuoi && !cho && !daXong) { daXong = true; o.xong && o.xong(); }
     }
-    // Điện thoại: kéo cho thấy cả hình lẫn nút bấm
+    // Điện thoại: kéo cho thấy cả hình lẫn nút bấm. Tự cuộn từng khung hình thay vì nhờ trình duyệt cuộn mượt,
+    // vì cú cuộn của trình duyệt không dừng khi sang trang, làm trang mới bị trôi xuống.
+    let troi = 0;
+    const dungTroi = () => cancelAnimationFrame(troi);
+    function cuonToi(dich) {
+      dungTroi();
+      dich = Math.max(0, Math.min(dich, document.documentElement.scrollHeight - innerHeight));
+      if (matchMedia("(prefers-reduced-motion: reduce)").matches) { scrollTo(0, dich); return; }
+      const tu = scrollY; let bd;
+      const nhip = t => {
+        bd = bd === undefined ? t : bd;
+        const p = Math.min(1, (t - bd) / 280);
+        scrollTo(0, tu + (dich - tu) * (1 - (1 - p) ** 3));
+        if (p < 1) troi = requestAnimationFrame(nhip);
+      };
+      troi = requestAnimationFrame(nhip);
+    }
     function keo() {
       const r = than.getBoundingClientRect(), day = innerHeight - 72;
       if (r.bottom > day || r.top < 0)
-        scrollTo({ top: scrollY + (r.height > day - 8 ? r.bottom - day : r.top - 8), behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+        cuonToi(scrollY + (r.height > day - 8 ? r.bottom - day : r.top - 8));
     }
     function di(k) {
       i = Math.max(0, Math.min(n - 1, k)); ve();
@@ -124,7 +141,9 @@
     ve();
     const ro = new ResizeObserver(() => { const t = trangThai(); veDay(t.v, t.hien); });
     ro.observe(khung);
-    W.donDep.push(() => ro.disconnect());
+    // Người dùng tự cuộn, hoặc sang trang khác: dừng ngay
+    for (const t of ["wheel", "touchstart"]) document.addEventListener(t, dungTroi, { passive: true });
+    W.donDep.push(() => { ro.disconnect(); dungTroi(); for (const t of ["wheel", "touchstart"]) document.removeEventListener(t, dungTroi); });
     return than;
   };
 })();
